@@ -1702,14 +1702,14 @@ A = A\cap (B\cup B^c) = (A\cap B)\cup (A\cap B^c)
 <p>Toplam olasılık kuralı, bir olayın olasılığını doğrudan hesaplayamadığımız ama örneklem uzayını parçalara ayırdığımızda her parçada hesaplayabildiğimiz durumlarda kullanılır. Bir uygulaması için <a href="#exr-toplamolasilik1" class="quarto-xref">Alıştırma&nbsp;<span>7.7</span></a> içindeki havayolu örneğine bakabilirsiniz.</p>
 <p>Bu kural genelleştirilebilir.</p>
 <div id="thm-totalp2" class="theorem">
-<p><span class="theorem-title"><strong>Teorem 7.3 (Genelleştirilmiş toplam olasılık kuralı)</strong></span> <span class="math inline">\(A_1,A_2,\ldots,A_k\)</span> olayları karşılıklı bağdaşmaz ve birleşimleri örneklem uzayı <span class="math inline">\(S\)</span> olsun, yani <span class="math inline">\(i\ne j\)</span> için <span class="math inline">\(A_i\cap A_j=\emptyset\)</span> ve <span class="math inline">\(\bigcup_{i=1}^k A_i = S\)</span>. Bu iki özelliği sağlayan <span class="math inline">\(A_1,A_2,\ldots,A_k\)</span> olaylarına <span class="math inline">\(S\)</span>’nin bir partisyonu denir (<a href="#fig-partitionB" class="quarto-xref">Şekil&nbsp;<span>7.16</span></a>).</p>
+<p><span class="theorem-title"><strong>Teorem 7.3 (Genelleştirilmiş toplam olasılık kuralı)</strong></span> <span class="math inline">\(A_1,A_2,\ldots,A_k\)</span> olayları karşılıklı bağdaşmaz ve birleşimleri örneklem uzayı <span class="math inline">\(S\)</span> olsun, yani <span class="math inline">\(i\ne j\)</span> için <span class="math inline">\(A_i\cap A_j=\emptyset\)</span> ve <span class="math inline">\(\bigcup_{i=1}^k A_i = S\)</span>. Bu iki özelliği sağlayan <span class="math inline">\(A_1,A_2,\ldots,A_k\)</span> olaylarına <span class="math inline">\(S\)</span>’nin bir <strong>parçalanışı</strong> (partisyon, bölüntü) denir (<a href="#fig-partitionB" class="quarto-xref">Şekil&nbsp;<span>7.16</span></a>).</p>
 <div id="fig-partitionB" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-partitionB-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="img/venn-partition3.svg" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-partitionB-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Şekil&nbsp;7.16: Örneklem uzayının bir partisyonu
+Şekil&nbsp;7.16: Örneklem uzayının bir parçalanışı
 </figcaption>
 </figure>
 </div>
@@ -1738,7 +1738,7 @@ A = A\cap (B\cup B^c) = (A\cap B)\cup (A\cap B^c)
 \mathbb{P}(A|B) = q\cdot \mathbb{P}(A),~~~q=\frac{\mathbb{P}(B|A)}{\mathbb{P}(B)}
 \]</span> ile bulunur.</p>
 <div id="thm-bayes2" class="theorem">
-<p><span class="theorem-title"><strong>Teorem 7.5 (Toplam olasılıklar ile Bayes kuralı)</strong></span> <span class="math inline">\(A_1,A_2,\ldots,A_k\)</span> olayları <span class="math inline">\(S\)</span>’nin bir partisyonu ise Bayes kuralı şu biçimi alır: <span id="eq-bayes2"><span class="math display">\[
+<p><span class="theorem-title"><strong>Teorem 7.5 (Toplam olasılıklar ile Bayes kuralı)</strong></span> <span class="math inline">\(A_1,A_2,\ldots,A_k\)</span> olayları <span class="math inline">\(S\)</span>’nin bir parçalanışı ise Bayes kuralı şu biçimi alır: <span id="eq-bayes2"><span class="math display">\[
 \mathbb{P}(A_j|B) =  \frac{\mathbb{P}(B|A_j)\mathbb{P}(A_j)}{\sum_{i=1}^k \mathbb{P}(B| A_i)\mathbb{P}(A_i)}
 \tag{7.19}\]</span></span> Paydada yer alan <span class="math inline">\(\mathbb{P}(B)\)</span>’nin toplam olasılık formunda yazıldığına dikkat ediniz.</p>
 </div>

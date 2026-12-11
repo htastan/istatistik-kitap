@@ -55,7 +55,27 @@ div.sourceCode
 @media screen {
 pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -288,18 +308,19 @@ window.Quarto = {
     <h2 id="toc-title">İçindekiler</h2>
    
   <ul>
-  <li><a href="#olasılık-yoğunluk-fonksiyonu" id="toc-olasılık-yoğunluk-fonksiyonu" class="nav-link active" data-scroll-target="#olasılık-yoğunluk-fonksiyonu"><span class="header-section-number">10.1</span> Olasılık Yoğunluk Fonksiyonu</a></li>
-  <li><a href="#birikimli-dağılım-fonksiyonu" id="toc-birikimli-dağılım-fonksiyonu" class="nav-link" data-scroll-target="#birikimli-dağılım-fonksiyonu"><span class="header-section-number">10.2</span> Birikimli Dağılım Fonksiyonu</a></li>
-  <li><a href="#kantil-fonksiyonu" id="toc-kantil-fonksiyonu" class="nav-link" data-scroll-target="#kantil-fonksiyonu"><span class="header-section-number">10.3</span> Kantil Fonksiyonu</a></li>
-  <li><a href="#normal-dağılımın-özellikleri" id="toc-normal-dağılımın-özellikleri" class="nav-link" data-scroll-target="#normal-dağılımın-özellikleri"><span class="header-section-number">10.4</span> Normal Dağılımın Özellikleri</a></li>
-  <li><a href="#standart-normal-dağılım" id="toc-standart-normal-dağılım" class="nav-link" data-scroll-target="#standart-normal-dağılım"><span class="header-section-number">10.5</span> Standart Normal Dağılım</a></li>
-  <li><a href="#z-tabloları-ile-normal-dağılım-olasılıklarının-hesaplanması" id="toc-z-tabloları-ile-normal-dağılım-olasılıklarının-hesaplanması" class="nav-link" data-scroll-target="#z-tabloları-ile-normal-dağılım-olasılıklarının-hesaplanması"><span class="header-section-number">10.6</span> Z Tabloları ile Normal Dağılım Olasılıklarının Hesaplanması</a></li>
-  <li><a href="#normal-dağılım-ve-gerçek-veriler" id="toc-normal-dağılım-ve-gerçek-veriler" class="nav-link" data-scroll-target="#normal-dağılım-ve-gerçek-veriler"><span class="header-section-number">10.7</span> Normal Dağılım ve Gerçek Veriler</a>
+  <li><a href="#sec-normal-nereden" id="toc-sec-normal-nereden" class="nav-link active" data-scroll-target="#sec-normal-nereden"><span class="header-section-number">10.1</span> Normal Dağılım Nereden Çıkıyor?</a></li>
+  <li><a href="#olasılık-yoğunluk-fonksiyonu" id="toc-olasılık-yoğunluk-fonksiyonu" class="nav-link" data-scroll-target="#olasılık-yoğunluk-fonksiyonu"><span class="header-section-number">10.2</span> Olasılık Yoğunluk Fonksiyonu</a></li>
+  <li><a href="#birikimli-dağılım-fonksiyonu" id="toc-birikimli-dağılım-fonksiyonu" class="nav-link" data-scroll-target="#birikimli-dağılım-fonksiyonu"><span class="header-section-number">10.3</span> Birikimli Dağılım Fonksiyonu</a></li>
+  <li><a href="#kantil-fonksiyonu" id="toc-kantil-fonksiyonu" class="nav-link" data-scroll-target="#kantil-fonksiyonu"><span class="header-section-number">10.4</span> Kantil Fonksiyonu</a></li>
+  <li><a href="#normal-dağılımın-özellikleri" id="toc-normal-dağılımın-özellikleri" class="nav-link" data-scroll-target="#normal-dağılımın-özellikleri"><span class="header-section-number">10.5</span> Normal Dağılımın Özellikleri</a></li>
+  <li><a href="#standart-normal-dağılım" id="toc-standart-normal-dağılım" class="nav-link" data-scroll-target="#standart-normal-dağılım"><span class="header-section-number">10.6</span> Standart Normal Dağılım</a></li>
+  <li><a href="#z-tabloları-ile-normal-dağılım-olasılıklarının-hesaplanması" id="toc-z-tabloları-ile-normal-dağılım-olasılıklarının-hesaplanması" class="nav-link" data-scroll-target="#z-tabloları-ile-normal-dağılım-olasılıklarının-hesaplanması"><span class="header-section-number">10.7</span> Z Tabloları ile Normal Dağılım Olasılıklarının Hesaplanması</a></li>
+  <li><a href="#normal-dağılım-ve-gerçek-veriler" id="toc-normal-dağılım-ve-gerçek-veriler" class="nav-link" data-scroll-target="#normal-dağılım-ve-gerçek-veriler"><span class="header-section-number">10.8</span> Normal Dağılım ve Gerçek Veriler</a>
   <ul>
-  <li><a href="#sec-normal-qq" id="toc-sec-normal-qq" class="nav-link" data-scroll-target="#sec-normal-qq"><span class="header-section-number">10.7.1</span> Normal Q-Q grafiği</a></li>
+  <li><a href="#sec-normal-qq" id="toc-sec-normal-qq" class="nav-link" data-scroll-target="#sec-normal-qq"><span class="header-section-number">10.8.1</span> Normal Q-Q grafiği</a></li>
   </ul></li>
-  <li><a href="#çözümlü-alıştırmalar" id="toc-çözümlü-alıştırmalar" class="nav-link" data-scroll-target="#çözümlü-alıştırmalar"><span class="header-section-number">10.8</span> Çözümlü Alıştırmalar</a></li>
-  <li><a href="#problemler" id="toc-problemler" class="nav-link" data-scroll-target="#problemler"><span class="header-section-number">10.9</span> Problemler</a></li>
+  <li><a href="#çözümlü-alıştırmalar" id="toc-çözümlü-alıştırmalar" class="nav-link" data-scroll-target="#çözümlü-alıştırmalar"><span class="header-section-number">10.9</span> Çözümlü Alıştırmalar</a></li>
+  <li><a href="#problemler" id="toc-problemler" class="nav-link" data-scroll-target="#problemler"><span class="header-section-number">10.10</span> Problemler</a></li>
   </ul>
 </nav>
     </div>
@@ -358,8 +379,65 @@ window.Quarto = {
 <p>Normal dağılım istatistikte en çok kullanılan olasılık dağılımıdır. Bunun nedeni yalnızca pek çok değişkenin dağılımının çan eğrisine benzemesi değildir. Asıl neden, anakütle hangi dağılıma sahip olursa olsun örneklem ortalamasının dağılımının gözlem sayısı arttıkça normale yaklaşmasıdır. Merkezi Limit Teoremi adı verilen bu sonucu Kısım II’de ele alacağız. Çıkarım yöntemlerinin çoğu bu teoreme dayandığı için normal dağılım, veriler normal dağılmasa bile istatistiğin merkezinde yer alır.</p>
 <p>Öte yandan her değişken normal dağılmaz. Hane gelirleri ya da sipariş tutarları gibi pek çok ekonomik değişken sağa çarpıktır. Bölümün sonunda kitaptaki veri kümeleri üzerinde normal dağılımın ne zaman işe yaradığını, ne zaman yanıltıcı olduğunu göreceğiz.</p>
 <p>Bu bölümde, normal dağılımın temel özelliklerini inceleyeceğiz. Olasılık yoğunluk fonksiyonu ve birikimli dağılım fonksiyonunu tanıtacak, normal dağılımı kullanarak olasılık hesaplamalarının nasıl yapılacağını göstereceğiz.</p>
-<section id="olasılık-yoğunluk-fonksiyonu" class="level2" data-number="10.1">
-<h2 data-number="10.1" class="anchored" data-anchor-id="olasılık-yoğunluk-fonksiyonu"><span class="header-section-number">10.1</span> Olasılık Yoğunluk Fonksiyonu</h2>
+<section id="sec-normal-nereden" class="level2" data-number="10.1">
+<h2 data-number="10.1" class="anchored" data-anchor-id="sec-normal-nereden"><span class="header-section-number">10.1</span> Normal Dağılım Nereden Çıkıyor?</h2>
+<p>Normal dağılımın neden bu kadar sık karşımıza çıktığını basit bir aletle görebiliriz. Francis Galton’ın 1870’lerde tasarladığı ve bugün Galton tahtası olarak bilinen alet, dik duran bir tahtaya sıra sıra çakılmış çivilerden ve en altta yan yana dizilmiş kutulardan oluşur. Üstten bırakılan bir top her sırada bir çiviye çarpar ve sağa ya da sola sapar. Galton bu aleti 1889’da yayımladığı <em>Natural Inheritance</em> kitabında anlatmıştır.</p>
+<p>Tahtada <span class="math inline">\(R\)</span> sıra çivi olsun. Topun <span class="math inline">\(i\)</span>’inci sırada sağa sapmasını <span class="math inline">\(Z_i=1\)</span>, sola sapmasını <span class="math inline">\(Z_i=0\)</span> ile gösterelim. Her sırada sağa sapma olasılığı <span class="math inline">\(p\)</span> ise ve sapmalar birbirinden bağımsızsa her <span class="math inline">\(Z_i\)</span> bir Bernoulli denemesidir. Topun düştüğü kutuyu sağa sapma sayısı belirler <span class="math display">\[
+X = Z_1 + Z_2 + \cdots + Z_R \sim Binom(R,~p)
+\]</span> Bu, <a href="Kesiklird.html#sec-binom" class="quarto-xref"><span>Kısım 8.5.2</span></a>’da gördüğümüz binom dağılımıdır. Denemelerin yerini çivi sıraları, başarının yerini sağa sapma almıştır. Sağa ve sola sapma eşit olasılıklıysa (<span class="math inline">\(p=0.5\)</span>) <span class="math display">\[
+\P(X=k)=\binom{R}{k}\left(\frac{1}{2}\right)^R,\quad k=0,1,\ldots,R
+\]</span> olur. Bu formülün tahta üzerinde somut bir anlamı vardır. <span class="math inline">\(k\)</span> numaralı kutuya giden her yol, <span class="math inline">\(R\)</span> sapmanın <span class="math inline">\(k\)</span> tanesinin sağa olmasıyla oluşur. Bu tür yolların sayısı <span class="math inline">\(\binom{R}{k}\)</span>, her birinin olasılığı ise <span class="math inline">\((1/2)^R\)</span>’dir. <a href="#fig-galton-tahta" class="quarto-xref">Şekil&nbsp;<span>10.1</span></a> <span class="math inline">\(R=4\)</span> için bu yolları göstermektedir. Kutulardaki 1, 4, 6, 4, 1 sayıları Pascal üçgeninin bir satırıdır. Ortadaki kutuya giden yol sayısı en fazla olduğu için toplar ortada birikir.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-galton-tahta" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-galton-tahta-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="Normal_files/figure-html/fig-galton-tahta-1.png" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-galton-tahta-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Şekil&nbsp;10.1: Galton tahtası (<span class="math inline">\(R=4\)</span>). Kutulardaki sayılar o kutuya giden yol sayısıdır. Kırmızı yol sağ, sol, sağ, sağ sapmalarıyla <span class="math inline">\(k=3\)</span> kutusuna ulaşır.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>Sıra sayısı arttıkça ne olur? <a href="#fig-galton-yakinsama" class="quarto-xref">Şekil&nbsp;<span>10.2</span></a> <span class="math inline">\(R=4\)</span>, <span class="math inline">\(R=10\)</span> ve <span class="math inline">\(R=30\)</span> için binom olasılıklarını ve aynı ortalama ile varyansa sahip normal yoğunluk eğrisini birlikte göstermektedir. Binom dağılımının ortalaması <span class="math inline">\(Rp\)</span>, varyansı <span class="math inline">\(Rp(1-p)\)</span> olduğundan karşılaştırmada <span class="math inline">\(\mu=Rp\)</span> ve <span class="math inline">\(\sigma^2=Rp(1-p)\)</span> alınmıştır. <span class="math inline">\(R\)</span> büyüdükçe çubukların tepeleri normal eğriye giderek daha iyi oturur.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-galton-yakinsama" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-galton-yakinsama-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="Normal_files/figure-html/fig-galton-yakinsama-1.png" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-galton-yakinsama-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Şekil&nbsp;10.2: Sıra sayısı arttıkça <span class="math inline">\(Binom(R,~0.5)\)</span> olasılıkları (dikey çubuklar) <span class="math inline">\(N(R/2,~R/4)\)</span> yoğunluk eğrisine yaklaşır.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p><span class="math inline">\(p\)</span> 0.5’ten farklı olduğunda, örneğin <span class="math inline">\(p=0.2\)</span> ise, toplar sola yığılır ve dağılım sağa çarpık olur. Sıra sayısı arttıkça çarpıklık azalır ve dağılım yine normale yaklaşır. Binom olasılıklarının normal dağılımla yaklaşık olarak hesaplanması <a href="#exr-normal-ex6" class="quarto-xref">Alıştırma&nbsp;<span>10.6</span></a>’da ele alınmıştır.</p>
+<p>Galton tahtasından çıkan sonuç genel bir ilkenin özel bir hâlidir. Çok sayıda küçük ve bağımsız etkinin toplamı normal dağılıma yaklaşır. Topun son konumu tek tek sapmaların toplamıdır ve hiçbir sapma sonucu tek başına belirlemez. Bir ölçümdeki hata, bir bireyin boyu ya da bir ürünün ağırlığı da benzer biçimde çok sayıda küçük etkinin toplamı olarak düşünülebilir. Bu ilkenin genel biçimi Merkezi Limit Teoremi’dir ve Kısım II’de ele alınacaktır.</p>
+<div class="callout callout-style-simple callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">İpucu</span>Deneyiniz
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Bir topun sağa sapma sayısı <code>rbinom()</code> ile üretilebilir. Aşağıdaki kod 20 sıralı bir tahtaya 5000 top bırakır ve kutulardaki top sayılarını çizer.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>x <span class="ot">&lt;-</span> <span class="fu">rbinom</span>(<span class="dv">5000</span>, <span class="at">size =</span> <span class="dv">20</span>, <span class="at">prob =</span> <span class="fl">0.5</span>)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">barplot</span>(<span class="fu">table</span>(<span class="fu">factor</span>(x, <span class="at">levels =</span> <span class="dv">0</span><span class="sc">:</span><span class="dv">20</span>)))</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Önce <code>prob = 0.2</code> yazıp dağılımın nasıl çarpıklaştığına bakın. Sonra <code>size</code> değerini 100’e çıkarın. Çarpıklık ne oluyor?</p>
+</div>
+</div>
+<p>Bu yaklaşımı ilk fark eden Abraham de Moivre’dir. De Moivre 1733’te çok sayıda yazı-tura atışında binom olasılıklarını yaklaşık hesaplarken bugün normal eğri dediğimiz eğriyi buldu. Carl Friedrich Gauss 1809’da gök cisimlerinin konum ölçümlerindeki hataların dağılımı olarak bu eğriyi kullandı. Normal dağılıma Gauss dağılımı denmesi buradan gelir. Pierre-Simon Laplace 1810’da çok sayıda küçük ve bağımsız etkinin toplamının bu eğriye yaklaştığını gösterdi. Adolphe Quetelet eğriyi insan ölçümlerine uyguladı. Quetelet’nin kullandığı verilerden biri 5738 İskoç askerin göğüs çevresi ölçümleridir. İlk kullanım ölçüm hatalarıyla ilgili olduğu için eğrinin eski adlarından biri hata eğrisidir. Normal adı ise 19. yüzyılın sonunda yaygınlaştı <span class="citation" data-cites="stigler1986">(<a href="kaynaklar.html#ref-stigler1986" role="doc-biblioref">Stigler 1986</a>)</span>.</p>
+</section>
+<section id="olasılık-yoğunluk-fonksiyonu" class="level2" data-number="10.2">
+<h2 data-number="10.2" class="anchored" data-anchor-id="olasılık-yoğunluk-fonksiyonu"><span class="header-section-number">10.2</span> Olasılık Yoğunluk Fonksiyonu</h2>
 <div id="def-normal1" class="theorem definition">
 <p><span class="theorem-title"><strong>Tanım 10.1</strong></span> Sürekli rassal değişken <span class="math inline">\(X\)</span>, ortalaması <span class="math inline">\(\mu\)</span> ve varyansı <span class="math inline">\(\sigma^2\)</span> olan bir normal dağılıma sahipse olasılık yoğunluk fonksiyonu <span id="eq-normal2"><span class="math display">\[
     f(x;\mu,\sigma^2)=\frac{1}{\sigma\sqrt{2\pi}}\exp\left(-\frac{1}{2\sigma^2}(x-\mu)^2\right),\quad
@@ -377,15 +455,15 @@ X\sim N(\mu,~\sigma^2)
 <img src="Normal_files/figure-html/fig-normaloyf1-1.png" class="img-fluid figure-img" style="width:100.0%">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-normaloyf1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Şekil&nbsp;10.1: Normal olasılık yoğunluk fonksiyonu
+Şekil&nbsp;10.3: Normal olasılık yoğunluk fonksiyonu
 </figcaption>
 </figure>
 </div>
 </div>
 </div>
-<p><a href="#fig-normaloyf1" class="quarto-xref">Şekil&nbsp;<span>10.1</span></a> bu yoğunluk fonksiyonunun grafiğini göstermektedir. Normal yoğunluk ortalama <span class="math inline">\(\mu\)</span> çevresinde simetrik dağılır ve biçiminden dolayı çan eğrisi olarak da bilinir. Bu yoğunluk fonksiyonunu kullanarak <span class="math inline">\(X\)</span> ile ilgili olasılıkları hesaplayabiliriz. Normal yoğunluk fonksiyonu kullanılarak <span class="math inline">\(X\)</span>’in beklenen değerinin <span class="math inline">\(\E(X)=\mu\)</span>, varyansının <span class="math inline">\(\Var(X)=\sigma^2\)</span> ve standart sapmasının <span class="math inline">\(\sigma\)</span> olduğu gösterilebilir. Ortalama ve varyans biliniyorsa <span class="math inline">\(X\)</span> değişkenine ilişkin aralık olasılıkları, izleyen alt bölümlerde göreceğimiz gibi, kolayca hesaplanabilir.</p>
-<p>Normal dağılımın ortalamasını ifade eden <span class="math inline">\(\mu\)</span> konum ya da lokasyon parametresi olarak da bilinir. Varyansı sabit tutarak ortalamayı değiştirdiğimizde dağılımın şekli bozulmadan sağa ya da sola kaydığı görülebilir (bkz. <a href="#fig-normal1-1" class="quarto-xref">Şekil&nbsp;<span>10.2 (a)</span></a>).</p>
-<p>Varyans <span class="math inline">\(\sigma^2\)</span> ise dağılımın yayılımını belirler. Bu nedenle standart sapma <span class="math inline">\(\sigma\)</span> ölçek parametresi olarak da bilinir. Bu kez ortalamayı sabit tutup varyansı değiştirdiğimizde yayılımın değiştiğini görebiliriz (bkz. <a href="#fig-normal1-2" class="quarto-xref">Şekil&nbsp;<span>10.2 (b)</span></a>). Varyans arttıkça ortalamadan uzak değerler daha olası hâle gelir, eğrinin tepesi alçalır ve yoğunluk fonksiyonu yayvanlaşır. Eğrinin altındaki toplam alan her durumda 1’dir.</p>
+<p><a href="#fig-normaloyf1" class="quarto-xref">Şekil&nbsp;<span>10.3</span></a> bu yoğunluk fonksiyonunun grafiğini göstermektedir. Normal yoğunluk ortalama <span class="math inline">\(\mu\)</span> çevresinde simetrik dağılır ve biçiminden dolayı çan eğrisi olarak da bilinir. Bu yoğunluk fonksiyonunu kullanarak <span class="math inline">\(X\)</span> ile ilgili olasılıkları hesaplayabiliriz. Normal yoğunluk fonksiyonu kullanılarak <span class="math inline">\(X\)</span>’in beklenen değerinin <span class="math inline">\(\E(X)=\mu\)</span>, varyansının <span class="math inline">\(\Var(X)=\sigma^2\)</span> ve standart sapmasının <span class="math inline">\(\sigma\)</span> olduğu gösterilebilir. Ortalama ve varyans biliniyorsa <span class="math inline">\(X\)</span> değişkenine ilişkin aralık olasılıkları, izleyen alt bölümlerde göreceğimiz gibi, kolayca hesaplanabilir.</p>
+<p>Normal dağılımın ortalamasını ifade eden <span class="math inline">\(\mu\)</span> konum ya da lokasyon parametresi olarak da bilinir. Varyansı sabit tutarak ortalamayı değiştirdiğimizde dağılımın şekli bozulmadan sağa ya da sola kaydığı görülebilir (bkz. <a href="#fig-normal1-1" class="quarto-xref">Şekil&nbsp;<span>10.4 (a)</span></a>).</p>
+<p>Varyans <span class="math inline">\(\sigma^2\)</span> ise dağılımın yayılımını belirler. Bu nedenle standart sapma <span class="math inline">\(\sigma\)</span> ölçek parametresi olarak da bilinir. Bu kez ortalamayı sabit tutup varyansı değiştirdiğimizde yayılımın değiştiğini görebiliriz (bkz. <a href="#fig-normal1-2" class="quarto-xref">Şekil&nbsp;<span>10.4 (b)</span></a>). Varyans arttıkça ortalamadan uzak değerler daha olası hâle gelir, eğrinin tepesi alçalır ve yoğunluk fonksiyonu yayvanlaşır. Eğrinin altındaki toplam alan her durumda 1’dir.</p>
 <div id="fig-normal1" class="quarto-layout-panel">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-normal1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -417,14 +495,55 @@ X\sim N(\mu,~\sigma^2)
 </div>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-normal1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Şekil&nbsp;10.2: Normal dağılımın parametreleri
+Şekil&nbsp;10.4: Normal dağılımın parametreleri
 </figcaption>
 </figure>
+</div>
+<div class="callout callout-style-simple callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Not</span>Neden <span class="math inline">\(e^{-x^2}\)</span>? Herschel’in düşünce deneyi
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Normal yoğunluk fonksiyonundaki <span class="math inline">\(e^{-x^2}\)</span> biçimi keyfi seçilmiş değildir. John Herschel, Quetelet’nin olasılık üzerine kitabını değerlendirdiği 1850 tarihli yazısında bu biçimin iki basit varsayımdan çıktığını gösterdi. Yazı 1869’da bir aktüerya dergisinde yeniden basıldı <span class="citation" data-cites="herschel1869">(<a href="kaynaklar.html#ref-herschel1869" role="doc-biblioref">Herschel 1869</a>)</span>. Herschel’in örneklerinden biri duvardaki bir hedefe yapılan tüfek atışları, bir başkası yüksekten bir hedefe bırakılan toptur. Her iki durumda da isabetler hedefin çevresine dağılır, merkezde yoğun, uzaklaştıkça seyrektir (<a href="#fig-herschel" class="quarto-xref">Şekil&nbsp;<span>10.5</span></a>).</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-herschel" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-herschel-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="Normal_files/figure-html/fig-herschel-1.png" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-herschel-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Şekil&nbsp;10.5: Hedefe yapılan 600 atış. Kesikli çemberler merkeze 1, 2 ve 3 birim uzaklığı gösterir. Kırmızı çember üzerindeki <span class="math inline">\((1.2,~1.6)\)</span> ve <span class="math inline">\((-2,~0)\)</span> noktalarının merkeze uzaklığı aynıdır.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>Hedeften yatay sapmayı <span class="math inline">\(x\)</span>, dikey sapmayı <span class="math inline">\(y\)</span> ile gösterelim. Herschel iki varsayım yapar.</p>
+<ol type="1">
+<li>Yatay ve dikey sapmalar birbirinden bağımsızdır. Bu durumda iki sapmanın birleşik yoğunluğu, kesikli değişkenlerde olduğu gibi, marjinal yoğunlukların çarpımı <span class="math inline">\(f(x)\,f(y)\)</span> olur (sürekli birleşik dağılımları <a href="Birlesikdagilimlar.html" class="quarto-xref"><span>Bölüm 11</span></a>’te ele alacağız). İki eksende aynı <span class="math inline">\(f\)</span> kullanılır, çünkü iki yöndeki hata aynı niteliktedir.</li>
+<li>Yoğunluk sapmanın yönüne değil yalnızca merkeze uzaklığa bağlıdır. Pisagor bağıntısına göre uzaklığın karesi <span class="math inline">\(x^2+y^2\)</span> olduğundan <span class="math display">\[
+f(x)\,f(y)=g(x^2+y^2)
+\]</span> yazılabilir. <a href="#fig-herschel" class="quarto-xref">Şekil&nbsp;<span>10.5</span></a>’deki <span class="math inline">\((1.2,~1.6)\)</span> ve <span class="math inline">\((-2,~0)\)</span> noktalarının koordinatları farklıdır, ama ikisi de merkeze 2 birim uzaktadır ve bu iki noktada yoğunluk aynıdır. Uzaklık <span class="math inline">\(\sqrt{x^2+y^2}\)</span> olduğu hâlde karekökün yazılmaması bir şey değiştirmez, çünkü uzaklığın her fonksiyonu uzaklığın karesinin de bir fonksiyonudur.</li>
+</ol>
+<p>İki tarafın doğal logaritmasını alıp <span class="math inline">\(h=\ln f\)</span> ve <span class="math inline">\(k=\ln g\)</span> yazarsak çarpım toplamaya dönüşür <span class="math display">\[
+h(x)+h(y)=k(x^2+y^2)
+\]</span> Sol taraf <span class="math inline">\(x\)</span>’e ve <span class="math inline">\(y\)</span>’ye ayrı ayrı bağlı iki terimin toplamı, sağ taraf ise yalnızca <span class="math inline">\(x^2+y^2\)</span>’nin fonksiyonudur. Bu eşitliği sağlayan tek sürekli biçim <span class="math inline">\(h(x)=a-c\,x^2\)</span>’dir. Üstel biçime dönersek <span class="math display">\[
+f(x)=A\,e^{-c\,x^2},\qquad A=e^a
+\]</span> buluruz. Varsayımlarda hiçbir formül yoktu, normal yoğunluğun biçimi kendiliğinden ortaya çıktı.</p>
+<p>Eşitliğin neden yalnızca bu biçimle sağlandığı kısaca şöyle gösterilebilir. <span class="math inline">\(y=0\)</span> koyarsak <span class="math inline">\(k(x^2)=h(x)+h(0)\)</span> olur. <span class="math inline">\(m(t)=h(\sqrt{t})-h(0)\)</span> tanımlanırsa eşitlik <span class="math inline">\(m(x^2)+m(y^2)=m(x^2+y^2)\)</span> biçimini alır. Toplamayı koruyan sürekli bir fonksiyon doğrusal olmak zorundadır, yani <span class="math inline">\(m(t)=-c\,t\)</span> olur. Buradan <span class="math inline">\(h(x)=h(0)-c\,x^2\)</span> elde edilir. Sonuçta doğrusal bir terim bulunmaz, çünkü <span class="math inline">\(y=0\)</span> için <span class="math inline">\(f(x)\,f(0)=g(x^2)\)</span> olduğundan <span class="math inline">\(f\)</span> yalnızca <span class="math inline">\(x^2\)</span>’ye bağlıdır ve <span class="math inline">\(f(x)=f(-x)\)</span> sağlanır. <span class="math inline">\(c\)</span> pozitif olmalıdır. Aksi hâlde yoğunluk merkezden uzaklaştıkça azalmaz ve eğrinin altındaki alan 1’e eşitlenemez.</p>
+<p>Bu sonucu <a href="#eq-normal2" class="quarto-xref">Denklem&nbsp;<span>10.1</span></a> ile karşılaştırırsak <span class="math inline">\(c=1/(2\sigma^2)\)</span> ve <span class="math inline">\(A=1/(\sigma\sqrt{2\pi})\)</span> olduğunu görürüz. <span class="math inline">\(\sigma\)</span> atışların yayılımını belirler, <span class="math inline">\(A\)</span> ise eğrinin altındaki alanı 1 yapan sabittir. Hedefin <span class="math inline">\(\mu\)</span> kadar kayması <span class="math inline">\(x\)</span> yerine <span class="math inline">\(x-\mu\)</span> yazmak demektir. Aynı akıl yürütmeyi James Clerk Maxwell 1860’ta gaz moleküllerinin hızlarının dağılımını bulmak için kullandı. Gauss’un 1809’daki gerekçesi farklıydı. Gauss, aritmetik ortalamanın en olası değer olmasını sağlayan hata dağılımının bu biçimde olduğunu gösterdi.</p>
+</div>
 </div>
 <div id="exm-normalIQ1" class="theorem example">
 <p><span class="theorem-title"><strong>Örnek 10.1</strong></span> Bir ülkede yaşayan bireylerin IQ test skorları ortalaması 100 ve standart sapması 15 olan bir normal dağılıma uymaktadır. <span class="math inline">\(X\)</span> IQ puanı olmak üzere <span class="math display">\[
 X\sim N(100,~15^2)
-\]</span> yazabiliriz. <a href="#fig-normalIQ1" class="quarto-xref">Şekil&nbsp;<span>10.3</span></a> bu değişkenin yoğunluk grafiğini göstermektedir. Beklenen değer <span class="math inline">\(\E(X)=100\equiv \mu\)</span> çevresinde yoğunluğun en yüksek değerlere sahip olduğu kolayca görülebilir. Bu bireylerin IQ skorlarının ortalama çevresinde daha fazla yoğunlaştığını gösterir. Ortalamanın yanı sıra dağılımın yayılımını belirleyen standart sapma da önemlidir. Ortalama sabitken <span class="math inline">\(\sigma\)</span> arttıkça dağılım daha yayvan olur.</p>
+\]</span> yazabiliriz. <a href="#fig-normalIQ1" class="quarto-xref">Şekil&nbsp;<span>10.6</span></a> bu değişkenin yoğunluk grafiğini göstermektedir. Beklenen değer <span class="math inline">\(\E(X)=100\equiv \mu\)</span> çevresinde yoğunluğun en yüksek değerlere sahip olduğu kolayca görülebilir. Bu bireylerin IQ skorlarının ortalama çevresinde daha fazla yoğunlaştığını gösterir. Ortalamanın yanı sıra dağılımın yayılımını belirleyen standart sapma da önemlidir. Ortalama sabitken <span class="math inline">\(\sigma\)</span> arttıkça dağılım daha yayvan olur.</p>
 </div>
 <div class="cell">
 <div class="cell-output-display">
@@ -434,7 +553,7 @@ X\sim N(100,~15^2)
 <img src="Normal_files/figure-html/fig-normalIQ1-1.png" class="img-fluid figure-img" style="width:100.0%">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-normalIQ1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Şekil&nbsp;10.3: IQ puanının dağılımı, X ~ N(100, 225)
+Şekil&nbsp;10.6: IQ puanının dağılımı, X ~ N(100, 225)
 </figcaption>
 </figure>
 </div>
@@ -445,21 +564,21 @@ f(x;\mu=100,\sigma^2=15^2)=\frac{1}{15\sqrt{2\pi}}\exp\left(-\frac{1}{2}
 \left( \frac{100 - 100}{15} \right)^2\right) =\frac{1}{15\sqrt{2\pi}} e^{0}=0.0266
 \]</span> buluruz. R ile normal dağılım yoğunluklarını hesaplamak için <code>dnorm()</code> fonksiyonu kullanılabilir:</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">dnorm</span>(<span class="at">x =</span> <span class="dv">100</span>,    <span class="co"># yoğunluğunu hesaplamak istediğimiz x değeri</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>      <span class="at">mean =</span> <span class="dv">100</span>, <span class="co"># ortalama, mu</span></span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>      <span class="at">sd =</span> <span class="dv">15</span>     <span class="co"># standart sapma, sigma</span></span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>      )</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">dnorm</span>(<span class="at">x =</span> <span class="dv">100</span>,    <span class="co"># yoğunluğunu hesaplamak istediğimiz x değeri</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>      <span class="at">mean =</span> <span class="dv">100</span>, <span class="co"># ortalama, mu</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>      <span class="at">sd =</span> <span class="dv">15</span>     <span class="co"># standart sapma, sigma</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>      )</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 0.02659615</code></pre>
 </div>
 </div>
 <p>Benzer şekilde ortalamanın 1 standart sapma üstünde ve altındaki yoğunluk değerleri</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">dnorm</span>(<span class="dv">115</span>, <span class="dv">100</span>, <span class="dv">15</span>) <span class="co"># 100 + 15 </span></span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">dnorm</span>(<span class="dv">115</span>, <span class="dv">100</span>, <span class="dv">15</span>) <span class="co"># 100 + 15 </span></span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 0.01613138</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">dnorm</span>(<span class="dv">85</span>, <span class="dv">100</span>, <span class="dv">15</span>)  <span class="co"># 100 - 15</span></span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">dnorm</span>(<span class="dv">85</span>, <span class="dv">100</span>, <span class="dv">15</span>)  <span class="co"># 100 - 15</span></span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 0.01613138</code></pre>
 </div>
@@ -474,8 +593,8 @@ f(x;\mu=100,\sigma^2=15^2)=\frac{1}{15\sqrt{2\pi}}\exp\left(-\frac{1}{2}
 \P(a\leq X \leq b) = F(b)-F(a)
 \]</span> ile hesaplayabiliriz. Bilgisayar yardımıyla ya da özelleştirilmiş tablolar kullanarak ilgilendiğimiz aralık olasılıklarını nümerik yöntemlerle hesaplayabiliriz. İzleyen alt bölümlerde bu konuları ele alacağız.</p>
 </section>
-<section id="birikimli-dağılım-fonksiyonu" class="level2" data-number="10.2">
-<h2 data-number="10.2" class="anchored" data-anchor-id="birikimli-dağılım-fonksiyonu"><span class="header-section-number">10.2</span> Birikimli Dağılım Fonksiyonu</h2>
+<section id="birikimli-dağılım-fonksiyonu" class="level2" data-number="10.3">
+<h2 data-number="10.3" class="anchored" data-anchor-id="birikimli-dağılım-fonksiyonu"><span class="header-section-number">10.3</span> Birikimli Dağılım Fonksiyonu</h2>
 <div id="def-normalbdf1" class="theorem definition">
 <p><span class="theorem-title"><strong>Tanım 10.2</strong></span> Normal dağılımın birikimli dağılım fonksiyonu (bdf), <span class="math inline">\(X\)</span> rassal değişkeninin belirli bir <span class="math inline">\(x\)</span> değerini aşmama olasılığını, <span class="math inline">\(\P(X \leq x)\)</span>, verir. Matematiksel olarak, birikimli dağılım fonksiyonu <span class="math inline">\(F(x)\)</span> şu şekilde tanımlanır:</p>
 <p><span id="eq-normalcdf1"><span class="math display">\[
@@ -493,13 +612,13 @@ f(t) = \frac{1}{\sigma \sqrt{2\pi}} \exp\left(-\frac{1}{2}\left(\frac{t-\mu}{\si
 <img src="Normal_files/figure-html/fig-normalbdf1-1.png" class="img-fluid figure-img" style="width:100.0%">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-normalbdf1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Şekil&nbsp;10.4: Normal birikimli dağılım fonksiyonu
+Şekil&nbsp;10.7: Normal birikimli dağılım fonksiyonu
 </figcaption>
 </figure>
 </div>
 </div>
 </div>
-<p><a href="#fig-normalbdf1" class="quarto-xref">Şekil&nbsp;<span>10.4</span></a> Normal birikimli dağılım fonksiyonunu göstermektedir. <span class="math inline">\(F(x)\)</span>’in her zaman 0 ile 1 arasında değerler aldığına ve <span class="math inline">\(x\)</span> arttıkça monoton bir şekilde arttığına (azalmadığına) dikkat ediniz.</p>
+<p><a href="#fig-normalbdf1" class="quarto-xref">Şekil&nbsp;<span>10.7</span></a> Normal birikimli dağılım fonksiyonunu göstermektedir. <span class="math inline">\(F(x)\)</span>’in her zaman 0 ile 1 arasında değerler aldığına ve <span class="math inline">\(x\)</span> arttıkça monoton bir şekilde arttığına (azalmadığına) dikkat ediniz.</p>
 <div id="exm-normalIQ2" class="theorem example">
 <p><span class="theorem-title"><strong>Örnek 10.2</strong></span> IQ puanlarının normal dağılım gösterdiğini varsayalım: <span class="math inline">\(X \sim N(100,~ 15^2)\)</span>. Rassal seçilmiş bir bireyin IQ puanının 115’ten küçük olma olasılığı, <span class="math inline">\(\P(X\leq 115)\)</span>, kaçtır? 85’ten küçük olma olasılığı kaçtır? 85 ile 115 arasında olma olasılığı kaçtır?</p>
 <p><strong>Çözüm</strong></p>
@@ -507,15 +626,15 @@ f(t) = \frac{1}{\sigma \sqrt{2\pi}} \exp\left(-\frac{1}{2}\left(\frac{t-\mu}{\si
 F(115) = \int_{-\infty}^{115} f(t)~dt = \int_{-\infty}^{115} \frac{1}{15 \sqrt{2\pi}} \exp\left(-\frac{1}{2}\left(\frac{t-100}{15}\right)^2\right) dt
 \]</span> Bu integral R’da <code>pnorm()</code> fonksiyonu ile hesaplanabilir. Başka bir yol standart normal dağılım tablolarının kullanılmasıdır. Bunu daha sonra inceleyeceğiz.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="fu">pnorm</span>(<span class="dv">115</span>,         <span class="co"># ilgilendiğimiz x değeri</span></span>
-<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>      <span class="at">mean =</span> <span class="dv">100</span>,  <span class="co"># mu</span></span>
-<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>      <span class="at">sd =</span> <span class="dv">15</span>      <span class="co"># sigma</span></span>
-<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a>      )</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="fu">pnorm</span>(<span class="dv">115</span>,         <span class="co"># ilgilendiğimiz x değeri</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>      <span class="at">mean =</span> <span class="dv">100</span>,  <span class="co"># mu</span></span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>      <span class="at">sd =</span> <span class="dv">15</span>      <span class="co"># sigma</span></span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>      )</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 0.8413447</code></pre>
 </div>
 </div>
-<p>Bu sonuca göre, bireylerin yaklaşık %84’ünün IQ skoru 115’ten küçüktür diyebiliriz. <a href="#fig-normalIQbdf1" class="quarto-xref">Şekil&nbsp;<span>10.5</span></a> bu olasılığa karşılık gelen oyf’nin altındaki taranmış bölgeyi ve normal birikimli dağılım fonksiyonunu göstermektedir.</p>
+<p>Bu sonuca göre, bireylerin yaklaşık %84’ünün IQ skoru 115’ten küçüktür diyebiliriz. <a href="#fig-normalIQbdf1" class="quarto-xref">Şekil&nbsp;<span>10.8</span></a> bu olasılığa karşılık gelen oyf’nin altındaki taranmış bölgeyi ve normal birikimli dağılım fonksiyonunu göstermektedir.</p>
 <div id="fig-normalIQbdf1" class="quarto-layout-panel">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-normalIQbdf1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -547,7 +666,7 @@ F(115) = \int_{-\infty}^{115} f(t)~dt = \int_{-\infty}^{115} \frac{1}{15 \sqrt{2
 </div>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-normalIQbdf1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Şekil&nbsp;10.5: <span class="math inline">\(\P(X \leq 115)=\int_{-\infty}^{115} f(x)dx=F(115)=0.8413\)</span>
+Şekil&nbsp;10.8: <span class="math inline">\(\P(X \leq 115)=\int_{-\infty}^{115} f(x)dx=F(115)=0.8413\)</span>
 </figcaption>
 </figure>
 </div>
@@ -558,8 +677,8 @@ F(115) = \int_{-\infty}^{115} f(t)~dt = \int_{-\infty}^{115} \frac{1}{15 \sqrt{2
 F(85) = \int_{-\infty}^{85} f(t)~dt = \int_{-\infty}^{85} \frac{1}{15 \sqrt{2\pi}} \exp\left(-\frac{1}{2}\left(\frac{t-100}{15}\right)^2\right) dt
 \]</span> integralini R <code>pnorm()</code> fonksiyonu ile hesaplayalım:</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="co"># F(85) = P(X &lt;= 85)</span></span>
-<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="fu">pnorm</span>(<span class="dv">85</span>, <span class="dv">100</span>, <span class="dv">15</span>)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="co"># F(85) = P(X &lt;= 85)</span></span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a><span class="fu">pnorm</span>(<span class="dv">85</span>, <span class="dv">100</span>, <span class="dv">15</span>)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 0.1586553</code></pre>
 </div>
@@ -595,13 +714,13 @@ F(85) = \int_{-\infty}^{85} f(t)~dt = \int_{-\infty}^{85} \frac{1}{15 \sqrt{2\pi
 </div>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-normalIQbdf2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Şekil&nbsp;10.6: <span class="math inline">\(\P(X \leq 85)=\int_{-\infty}^{85} f(x)dx=F(85)=0.1587\)</span>
+Şekil&nbsp;10.9: <span class="math inline">\(\P(X \leq 85)=\int_{-\infty}^{85} f(x)dx=F(85)=0.1587\)</span>
 </figcaption>
 </figure>
 </div>
-<p><a href="#fig-normalIQbdf2" class="quarto-xref">Şekil&nbsp;<span>10.6</span></a> bu olasılığı yoğunluk ve birikimli dağılım fonksiyonu üzerinde göstermektedir. Böylece <span class="math inline">\(a=85\)</span> ve <span class="math inline">\(b=115\)</span> olmak üzere aralık olasılığı <span class="math display">\[
+<p><a href="#fig-normalIQbdf2" class="quarto-xref">Şekil&nbsp;<span>10.9</span></a> bu olasılığı yoğunluk ve birikimli dağılım fonksiyonu üzerinde göstermektedir. Böylece <span class="math inline">\(a=85\)</span> ve <span class="math inline">\(b=115\)</span> olmak üzere aralık olasılığı <span class="math display">\[
 \P(85 \leq X \leq 115) = F(115)-F(85) = 0.8413-0.1587=0.6826
-\]</span> yaklaşık %68.26 olur. Burada dört basamağa yuvarlanmış değerleri kullandık. <code>pnorm(115, 100, 15) - pnorm(85, 100, 15)</code> ile doğrudan hesaplanırsa 0.6827 bulunur. <a href="#fig-normalIQbdf3" class="quarto-xref">Şekil&nbsp;<span>10.7</span></a> bu aralık olasılığını oyf ve bdf üzerinde göstermektedir.</p>
+\]</span> yaklaşık %68.26 olur. Burada dört basamağa yuvarlanmış değerleri kullandık. <code>pnorm(115, 100, 15) - pnorm(85, 100, 15)</code> ile doğrudan hesaplanırsa 0.6827 bulunur. <a href="#fig-normalIQbdf3" class="quarto-xref">Şekil&nbsp;<span>10.10</span></a> bu aralık olasılığını oyf ve bdf üzerinde göstermektedir.</p>
 <div id="fig-normalIQbdf3" class="quarto-layout-panel">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-normalIQbdf3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -633,7 +752,7 @@ F(85) = \int_{-\infty}^{85} f(t)~dt = \int_{-\infty}^{85} \frac{1}{15 \sqrt{2\pi
 </div>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-normalIQbdf3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Şekil&nbsp;10.7: <span class="math inline">\(\P(85 \leq X \leq 115)=\int_{85}^{115} f(x)dx=F(115)-F(85)\)</span>
+Şekil&nbsp;10.10: <span class="math inline">\(\P(85 \leq X \leq 115)=\int_{85}^{115} f(x)dx=F(115)-F(85)\)</span>
 </figcaption>
 </figure>
 </div>
@@ -642,13 +761,13 @@ F(85) = \int_{-\infty}^{85} f(t)~dt = \int_{-\infty}^{85} \frac{1}{15 \sqrt{2\pi
 \]</span></p>
 <p>Benzer şekilde 2 standart sapma içinde olma olasılığını hesaplayalım:</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="co"># F(70) = P(X &lt;= 70), mu - 2*sigma = 70</span></span>
-<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a><span class="fu">pnorm</span>(<span class="dv">70</span>, <span class="dv">100</span>, <span class="dv">15</span>)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="co"># F(70) = P(X &lt;= 70), mu - 2*sigma = 70</span></span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a><span class="fu">pnorm</span>(<span class="dv">70</span>, <span class="dv">100</span>, <span class="dv">15</span>)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 0.02275013</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="co"># F(130) = P(X &lt;= 130), mu + 2*sigma = 130</span></span>
-<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a><span class="fu">pnorm</span>(<span class="dv">130</span>, <span class="dv">100</span>, <span class="dv">15</span>)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="co"># F(130) = P(X &lt;= 130), mu + 2*sigma = 130</span></span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a><span class="fu">pnorm</span>(<span class="dv">130</span>, <span class="dv">100</span>, <span class="dv">15</span>)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 0.9772499</code></pre>
 </div>
@@ -658,13 +777,13 @@ F(85) = \int_{-\infty}^{85} f(t)~dt = \int_{-\infty}^{85} \frac{1}{15 \sqrt{2\pi
 \]</span> yaklaşık %95 olur.</p>
 </div>
 </section>
-<section id="kantil-fonksiyonu" class="level2" data-number="10.3">
-<h2 data-number="10.3" class="anchored" data-anchor-id="kantil-fonksiyonu"><span class="header-section-number">10.3</span> Kantil Fonksiyonu</h2>
+<section id="kantil-fonksiyonu" class="level2" data-number="10.4">
+<h2 data-number="10.4" class="anchored" data-anchor-id="kantil-fonksiyonu"><span class="header-section-number">10.4</span> Kantil Fonksiyonu</h2>
 <div id="def-normalkantil1" class="theorem definition">
 <p><span class="theorem-title"><strong>Tanım 10.3</strong></span> <span class="math inline">\(Q(p)\)</span> ile göstereceğimiz kantil fonksiyonu verilmiş bir olasılık <span class="math inline">\(p\)</span> için <span class="math inline">\(F(x)\geq p\)</span> eşitsizliğini sağlayan en küçük <span class="math inline">\(x\)</span> değerini verir. Normal dağılımda <span class="math inline">\(F(x)\)</span> sürekli ve kesin artan olduğu için bu değer <span class="math inline">\(F(x)=p\)</span> eşitliğini sağlayan tek <span class="math inline">\(x\)</span> değeridir. Bu yüzden kantil fonksiyonunu birikimli dağılım fonksiyonunun tersi olarak düşünebiliriz:<br>
 <span class="math display">\[
 Q(p)=F^{-1}(p)
-\]</span> <a href="#fig-normalkantil1" class="quarto-xref">Şekil&nbsp;<span>10.8</span></a> normal dağılımın kantil fonksiyonunu göstermektedir. Bu grafikte <span class="math inline">\(x\)</span> ekseninde olasılık değerleri <span class="math inline">\(p\)</span>, <span class="math inline">\(y\)</span> ekseninde ise rassal değişken değerleri (kantiller) yer almaktadır. Kantil fonksiyonu özellikle belirli olasılıklara karşılık gelen kritik değerlerin bulunması ve güven aralıklarının oluşturulmasında oldukça faydalıdır.</p>
+\]</span> <a href="#fig-normalkantil1" class="quarto-xref">Şekil&nbsp;<span>10.11</span></a> normal dağılımın kantil fonksiyonunu göstermektedir. Bu grafikte <span class="math inline">\(x\)</span> ekseninde olasılık değerleri <span class="math inline">\(p\)</span>, <span class="math inline">\(y\)</span> ekseninde ise rassal değişken değerleri (kantiller) yer almaktadır. Kantil fonksiyonu özellikle belirli olasılıklara karşılık gelen kritik değerlerin bulunması ve güven aralıklarının oluşturulmasında oldukça faydalıdır.</p>
 <p>Eğer olasılığı biliyorsak buradan hareketle bu olasılığa karşılık gelen <span class="math inline">\(x\)</span> değerini, yani kantili bulabiliriz. Örneğin normal dağılım için simetriklik özelliğinden hareketle <span class="math display">\[
 Q(0.5)=F^{-1}(0.5)=\mu
 \]</span> olduğu, yani medyanın ortalamaya eşit olduğu görülebilir. Benzer şekilde <span class="math inline">\(Q(0.025)\)</span> ve <span class="math inline">\(Q(0.975)\)</span> bize 2.5 ve 97.5 yüzdeliklerini verir. Bu iki değer, <span class="math inline">\(X\)</span>’in %95 olasılıkla içine düşeceği bir aralık oluşturur. Bu bir olasılık aralığıdır. Kısım II’de bilinmeyen bir parametre için oluşturacağımız güven aralığıyla karıştırılmamalıdır.</p>
@@ -677,7 +796,7 @@ Q(0.5)=F^{-1}(0.5)=\mu
 <img src="Normal_files/figure-html/fig-normalkantil1-1.png" class="img-fluid figure-img" style="width:100.0%">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-normalkantil1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Şekil&nbsp;10.8: Normal dağılım kantil fonksiyonu
+Şekil&nbsp;10.11: Normal dağılım kantil fonksiyonu
 </figcaption>
 </figure>
 </div>
@@ -685,10 +804,10 @@ Q(0.5)=F^{-1}(0.5)=\mu
 </div>
 <p>R’da <code>qnorm()</code> fonksiyonunu kullanarak normal kantilleri hesaplayabiliriz. Örneğin</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="fu">qnorm</span>(<span class="fl">0.5</span>,         <span class="co"># p olasılık</span></span>
-<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>      <span class="at">mean =</span> <span class="dv">100</span>,  <span class="co"># mu</span></span>
-<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>      <span class="at">sd =</span> <span class="dv">15</span>      <span class="co"># sigma  </span></span>
-<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>      )</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="fu">qnorm</span>(<span class="fl">0.5</span>,         <span class="co"># p olasılık</span></span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>      <span class="at">mean =</span> <span class="dv">100</span>,  <span class="co"># mu</span></span>
+<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a>      <span class="at">sd =</span> <span class="dv">15</span>      <span class="co"># sigma  </span></span>
+<span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a>      )</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 100</code></pre>
 </div>
@@ -696,11 +815,11 @@ Q(0.5)=F^{-1}(0.5)=\mu
 <p>Yukarıdaki kod ile ortalaması 100 standart sapması 15 olan bir normal dağılımda, hangi değeri aşmama olasılığı %50’dir sorusunu cevaplamış olduk. Daha önce belirttiğimiz gibi normal dağılım için bu aynı zamanda ortalamaya eşittir.</p>
 <p>%25 ve %75 yüzdeliklerini (birinci ve üçüncü kartiller) bulalım:</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="fu">qnorm</span>(<span class="fl">0.25</span>, <span class="dv">100</span>, <span class="dv">15</span>)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="fu">qnorm</span>(<span class="fl">0.25</span>, <span class="dv">100</span>, <span class="dv">15</span>)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 89.88265</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="fu">qnorm</span>(<span class="fl">0.75</span>, <span class="dv">100</span>, <span class="dv">15</span>)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="fu">qnorm</span>(<span class="fl">0.75</span>, <span class="dv">100</span>, <span class="dv">15</span>)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 110.1173</code></pre>
 </div>
@@ -710,8 +829,8 @@ Q(0.5)=F^{-1}(0.5)=\mu
 <p><strong>Çözüm</strong></p>
 <p>R <code>qnorm()</code> fonksiyonunu kullanarak</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a>olasiliklar <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="fl">0.1</span>, <span class="fl">0.25</span>, <span class="fl">0.5</span>, <span class="fl">0.75</span>, <span class="fl">0.9</span>)</span>
-<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a><span class="fu">qnorm</span>(olasiliklar, <span class="at">mean =</span> <span class="dv">100</span>, <span class="at">sd =</span> <span class="dv">15</span>)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb22"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>olasiliklar <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="fl">0.1</span>, <span class="fl">0.25</span>, <span class="fl">0.5</span>, <span class="fl">0.75</span>, <span class="fl">0.9</span>)</span>
+<span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a><span class="fu">qnorm</span>(olasiliklar, <span class="at">mean =</span> <span class="dv">100</span>, <span class="at">sd =</span> <span class="dv">15</span>)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1]  80.77673  89.88265 100.00000 110.11735 119.22327</code></pre>
 </div>
@@ -719,8 +838,8 @@ Q(0.5)=F^{-1}(0.5)=\mu
 <p>Böylece bireylerin %10’unun 80.78’den, %25’inin 89.88’den, %50’sinin 100’den, %75’inin 110.12’den ve %90’ının 119.22’den küçük IQ skoruna sahip olduğunu söyleyebiliriz.</p>
 </div>
 </section>
-<section id="normal-dağılımın-özellikleri" class="level2" data-number="10.4">
-<h2 data-number="10.4" class="anchored" data-anchor-id="normal-dağılımın-özellikleri"><span class="header-section-number">10.4</span> Normal Dağılımın Özellikleri</h2>
+<section id="normal-dağılımın-özellikleri" class="level2" data-number="10.5">
+<h2 data-number="10.5" class="anchored" data-anchor-id="normal-dağılımın-özellikleri"><span class="header-section-number">10.5</span> Normal Dağılımın Özellikleri</h2>
 <p><strong>Simetriklik.</strong></p>
 <p>Daha önce belirttiğimiz gibi normal dağılım simetriktir. Simetri katsayısı sıfıra eşittir:<br>
 <span class="math display">\[
@@ -743,13 +862,13 @@ Q(0.5)=F^{-1}(0.5)=\mu
 <img src="Normal_files/figure-html/fig-normalkurtosis-1.png" class="img-fluid figure-img" style="width:100.0%">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-normalkurtosis-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Şekil&nbsp;10.9: Farklı basıklık (kurtosis) katsayılarına sahip dağılımlar
+Şekil&nbsp;10.12: Farklı basıklık (kurtosis) katsayılarına sahip dağılımlar
 </figcaption>
 </figure>
 </div>
 </div>
 </div>
-<p><a href="#fig-normalkurtosis" class="quarto-xref">Şekil&nbsp;<span>10.9</span></a> varyansları 1’e eşitlenmiş üç simetrik dağılımı karşılaştırmaktadır. Laplace dağılımının basıklık katsayısı 6, tekdüze dağılımınki 1.8’dir. “Platikurtik” ve “leptokurtik” terimleri, dağılımın tepe noktasının ve kuyruklarının normal dağılımla kıyaslandığında nasıl bir şekle sahip olduğunu ifade eder. Platikurtik dağılımlar normal dağılıma göre daha basık bir tepeye ve daha ince kuyruklara, leptokurtik dağılımlar ise daha sivri bir tepeye ve daha kalın kuyruklara sahiptir.</p>
+<p><a href="#fig-normalkurtosis" class="quarto-xref">Şekil&nbsp;<span>10.12</span></a> varyansları 1’e eşitlenmiş üç simetrik dağılımı karşılaştırmaktadır. Laplace dağılımının basıklık katsayısı 6, tekdüze dağılımınki 1.8’dir. “Platikurtik” ve “leptokurtik” terimleri, dağılımın tepe noktasının ve kuyruklarının normal dağılımla kıyaslandığında nasıl bir şekle sahip olduğunu ifade eder. Platikurtik dağılımlar normal dağılıma göre daha basık bir tepeye ve daha ince kuyruklara, leptokurtik dağılımlar ise daha sivri bir tepeye ve daha kalın kuyruklara sahiptir.</p>
 <p>Basıklık katsayısı 3’ten farklı olan bir dağılım normal olamaz. Bu yüzden platikurtik ve leptokurtik dağılımlar simetrik olsalar bile normal değildir. Ancak tersi doğru değildir: çarpıklığı 0 ve basıklığı 3 olan her dağılım normal değildir. Uygulamada verinin normal dağılımdan sapıp sapmadığı değerlendirilirken örneklem çarpıklık ve basıklık katsayılarının 0 ve 3’ten ne kadar uzak olduğuna bakılır. Bazı normallik sınamaları da bu fikre dayanır.</p>
 <p><strong>Doğrusal dönüştürmeler.</strong></p>
 <p>Normal dağılımın en önemli özelliklerinden biri doğrusal dönüştürmelerinin de normal dağılıma uymasıdır. Eğer <span class="math inline">\(X\sim~N(\mu,~\sigma^2)\)</span> ise, <span class="math inline">\(a\)</span> ve <span class="math inline">\(b\neq 0\)</span> sabit sayılar olmak üzere</p>
@@ -770,7 +889,7 @@ Y\sim~N(a+b\mu,~b^2\sigma^2)
 \E(Y)=1500+1.08\times 45000=50100,\quad \Var(Y)=1.08^2\times 6000^2=6480^2
 \]</span> ve <span class="math inline">\(Y\sim N(50100,~6480^2)\)</span> bulunur. Sabit ödeme yalnızca ortalamayı kaydırır. Standart sapma ise yalnızca %8’lik artış nedeniyle 6000 TL’den 6480 TL’ye çıkar. Yeni maaşın 60000 TL’yi aşma olasılığını R ile hesaplayalım:</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb23"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="dv">1</span> <span class="sc">-</span> <span class="fu">pnorm</span>(<span class="dv">60000</span>, <span class="at">mean =</span> <span class="dv">50100</span>, <span class="at">sd =</span> <span class="dv">6480</span>)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb24"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="dv">1</span> <span class="sc">-</span> <span class="fu">pnorm</span>(<span class="dv">60000</span>, <span class="at">mean =</span> <span class="dv">50100</span>, <span class="at">sd =</span> <span class="dv">6480</span>)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 0.06328386</code></pre>
 </div>
@@ -778,8 +897,8 @@ Y\sim~N(a+b\mu,~b^2\sigma^2)
 <p>Çalışanların yaklaşık %6’sının yeni maaşı 60000 TL’nin üzerinde olacaktır.</p>
 </div>
 </section>
-<section id="standart-normal-dağılım" class="level2" data-number="10.5">
-<h2 data-number="10.5" class="anchored" data-anchor-id="standart-normal-dağılım"><span class="header-section-number">10.5</span> Standart Normal Dağılım</h2>
+<section id="standart-normal-dağılım" class="level2" data-number="10.6">
+<h2 data-number="10.6" class="anchored" data-anchor-id="standart-normal-dağılım"><span class="header-section-number">10.6</span> Standart Normal Dağılım</h2>
 <p><span class="math inline">\(X\)</span> ortalaması <span class="math inline">\(\mu\)</span> ve varyansı <span class="math inline">\(\sigma^2\)</span> olan bir normal dağılıma uysun: <span class="math inline">\(X\sim~N(\mu,~\sigma^2)\)</span>. <span class="math inline">\(a\)</span> ve <span class="math inline">\(b\)</span> sabitlerini aşağıdaki gibi belirleyerek <span id="eq-snd3"><span class="math display">\[
 a=-\frac{\mu}{\sigma},~~~ b=\frac{1}{\sigma}
 \tag{10.7}\]</span></span> yeni bir rassal değişken tanımlayalım: <span id="eq-snd4"><span class="math display">\[
@@ -794,7 +913,7 @@ Z = a+bX = -\frac{\mu}{\sigma}+\frac{1}{\sigma}X=\frac{X-\mu}{\sigma}
 <img src="Normal_files/figure-html/fig-sndpdf-1.png" class="img-fluid figure-img" style="width:100.0%">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-sndpdf-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Şekil&nbsp;10.10: Standart normal dağılımın olasılık yoğunluk fonksiyonu
+Şekil&nbsp;10.13: Standart normal dağılımın olasılık yoğunluk fonksiyonu
 </figcaption>
 </figure>
 </div>
@@ -822,11 +941,11 @@ Z=\frac{X-\mu}{\sigma}~~  \Leftrightarrow~~  X=\sigma Z +\mu
 \phi(z)=\frac{1}{\sqrt{2\pi}}\exp\left(-\frac{1}{2}z^2\right),\quad
     -\infty &lt;z&lt;\infty
 \tag{10.9}\]</span></span></p>
-<p><a href="#fig-sndpdf" class="quarto-xref">Şekil&nbsp;<span>10.10</span></a> standart normal olasılık yoğunluk fonksiyonunun grafiğini göstermektedir.</p>
+<p><a href="#fig-sndpdf" class="quarto-xref">Şekil&nbsp;<span>10.13</span></a> standart normal olasılık yoğunluk fonksiyonunun grafiğini göstermektedir.</p>
 <p>Standart normal birikimli dağılım fonksiyonu ise <span id="eq-snd6"><span class="math display">\[
 \Phi(z)=\P(Z\leq z)=\int_{-\infty}^z
     \frac{1}{\sqrt{2\pi}}\exp\left(-\frac{1}{2}t^2\right)dt
-\tag{10.10}\]</span></span> olarak tanımlıdır (<a href="#fig-sndcdf-1" class="quarto-xref">Şekil&nbsp;<span>10.11 (a)</span></a>). Bu integrallerin kapalı bir çözümü yoktur.</p>
+\tag{10.10}\]</span></span> olarak tanımlıdır (<a href="#fig-sndcdf-1" class="quarto-xref">Şekil&nbsp;<span>10.14 (a)</span></a>). Bu integrallerin kapalı bir çözümü yoktur.</p>
 <div id="fig-sndcdf" class="quarto-layout-panel">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-sndcdf-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -858,39 +977,39 @@ Z=\frac{X-\mu}{\sigma}~~  \Leftrightarrow~~  X=\sigma Z +\mu
 </div>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-sndcdf-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Şekil&nbsp;10.11: Standart normal birikimli dağılım ve kantil fonksiyonu
+Şekil&nbsp;10.14: Standart normal birikimli dağılım ve kantil fonksiyonu
 </figcaption>
 </figure>
 </div>
 <p>Standart normal dağılımın olasılık yoğunluk ve birikimli dağılım fonksiyonlarını hesaplamak için, daha önce gördüğümüz gibi, <code>dnorm()</code> ve <code>pnorm()</code> fonksiyonlarını kullanabiliriz. İlgilendiğimiz olasılıkları hesaplamanın başka bir yolu standart normal tablosunu kullanmaktır. Bunu izleyen alt bölümde ele alacağız.</p>
 <p>Örnek olarak <span class="math inline">\(X\sim~N(100,~15^2)\)</span> dağılımı için 1 standart sapma içinde olma olasılığını düşünelim. Bunu daha önce bulmuştuk:</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb25"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a>p1 <span class="ot">&lt;-</span> <span class="fu">pnorm</span>(<span class="dv">85</span>, <span class="at">mean =</span> <span class="dv">100</span>, <span class="at">sd =</span> <span class="dv">15</span>)</span>
-<span id="cb25-2"><a href="#cb25-2" aria-hidden="true" tabindex="-1"></a>p2 <span class="ot">&lt;-</span> <span class="fu">pnorm</span>(<span class="dv">115</span>, <span class="at">mean =</span> <span class="dv">100</span>, <span class="at">sd =</span> <span class="dv">15</span>)</span>
-<span id="cb25-3"><a href="#cb25-3" aria-hidden="true" tabindex="-1"></a>p2 <span class="sc">-</span> p1</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb26"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a>p1 <span class="ot">&lt;-</span> <span class="fu">pnorm</span>(<span class="dv">85</span>, <span class="at">mean =</span> <span class="dv">100</span>, <span class="at">sd =</span> <span class="dv">15</span>)</span>
+<span id="cb26-2"><a href="#cb26-2" aria-hidden="true" tabindex="-1"></a>p2 <span class="ot">&lt;-</span> <span class="fu">pnorm</span>(<span class="dv">115</span>, <span class="at">mean =</span> <span class="dv">100</span>, <span class="at">sd =</span> <span class="dv">15</span>)</span>
+<span id="cb26-3"><a href="#cb26-3" aria-hidden="true" tabindex="-1"></a>p2 <span class="sc">-</span> p1</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 0.6826895</code></pre>
 </div>
 </div>
 <p>Aynı olasılığı standart normal dağılımdan hareketle bulmak için <span class="math inline">\(Z\)</span> dönüştürmesi yapmamız gerekir <span class="math inline">\(X=85\)</span> için <span class="math inline">\(Z=(85-100)/15=-1\)</span>, <span class="math inline">\(X=115\)</span> için <span class="math inline">\(Z=(115-100)/15=1\)</span> bulunur. Öyleyse</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb27"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a>pz1 <span class="ot">&lt;-</span> <span class="fu">pnorm</span>(<span class="sc">-</span><span class="dv">1</span>, <span class="at">mean =</span> <span class="dv">0</span>, <span class="at">sd =</span> <span class="dv">1</span>)</span>
-<span id="cb27-2"><a href="#cb27-2" aria-hidden="true" tabindex="-1"></a>pz2 <span class="ot">&lt;-</span> <span class="fu">pnorm</span>(<span class="dv">1</span>, <span class="at">mean =</span> <span class="dv">0</span>, <span class="at">sd =</span> <span class="dv">1</span>)</span>
-<span id="cb27-3"><a href="#cb27-3" aria-hidden="true" tabindex="-1"></a>pz2 <span class="sc">-</span> pz1</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb28"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a>pz1 <span class="ot">&lt;-</span> <span class="fu">pnorm</span>(<span class="sc">-</span><span class="dv">1</span>, <span class="at">mean =</span> <span class="dv">0</span>, <span class="at">sd =</span> <span class="dv">1</span>)</span>
+<span id="cb28-2"><a href="#cb28-2" aria-hidden="true" tabindex="-1"></a>pz2 <span class="ot">&lt;-</span> <span class="fu">pnorm</span>(<span class="dv">1</span>, <span class="at">mean =</span> <span class="dv">0</span>, <span class="at">sd =</span> <span class="dv">1</span>)</span>
+<span id="cb28-3"><a href="#cb28-3" aria-hidden="true" tabindex="-1"></a>pz2 <span class="sc">-</span> pz1</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 0.6826895</code></pre>
 </div>
 </div>
 <p>olur. Benzer şekilde 2 standart sapma içinde olma olasılığı</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb29"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a><span class="fu">pnorm</span>(<span class="dv">2</span>) <span class="sc">-</span> <span class="fu">pnorm</span>(<span class="sc">-</span><span class="dv">2</span>) </span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb30"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a><span class="fu">pnorm</span>(<span class="dv">2</span>) <span class="sc">-</span> <span class="fu">pnorm</span>(<span class="sc">-</span><span class="dv">2</span>) </span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 0.9544997</code></pre>
 </div>
 </div>
 <p>ve 3 standart sapma içinde olma olasılığı</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb31"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a><span class="fu">pnorm</span>(<span class="dv">3</span>) <span class="sc">-</span> <span class="fu">pnorm</span>(<span class="sc">-</span><span class="dv">3</span>) </span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb32"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a><span class="fu">pnorm</span>(<span class="dv">3</span>) <span class="sc">-</span> <span class="fu">pnorm</span>(<span class="sc">-</span><span class="dv">3</span>) </span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 0.9973002</code></pre>
 </div>
@@ -898,9 +1017,9 @@ Z=\frac{X-\mu}{\sigma}~~  \Leftrightarrow~~  X=\sigma Z +\mu
 <p>olarak bulunur. Bu değerler (yaklaşık %68.3, %95.4 ve %99.7) daha önce gördüğümüz ampirik kuralla (bkz. <a href="Betimsel-sayisal.html#thm-chebyshev2" class="quarto-xref">Teorem&nbsp;<span>5.2</span></a>) uyumludur. Ampirik kuraldaki yüzdeler zaten normal dağılımın bu özelliğinden gelir.</p>
 <p>Standart normal dağılımın kantil fonksiyonu da birikimli dağılımın tersi olarak tanımlanır: <span class="math display">\[
 Q(p) = \Phi^{-1} (p)
-\]</span> <a href="#fig-sndcdf-2" class="quarto-xref">Şekil&nbsp;<span>10.11 (b)</span></a> kantil fonksiyonunu göstermektedir. Kantil fonksiyonu, daha önce tanımladığımız gibi, <span class="math inline">\(p=\P(Z\le z)\)</span> verilmişken buna karşılık gelen <span class="math inline">\(z\)</span>’yi verir. Örneğin <span class="math inline">\(p=0.95\)</span> ise standart normal dağılımda buna karşılık gelen <span class="math inline">\(z\)</span></p>
+\]</span> <a href="#fig-sndcdf-2" class="quarto-xref">Şekil&nbsp;<span>10.14 (b)</span></a> kantil fonksiyonunu göstermektedir. Kantil fonksiyonu, daha önce tanımladığımız gibi, <span class="math inline">\(p=\P(Z\le z)\)</span> verilmişken buna karşılık gelen <span class="math inline">\(z\)</span>’yi verir. Örneğin <span class="math inline">\(p=0.95\)</span> ise standart normal dağılımda buna karşılık gelen <span class="math inline">\(z\)</span></p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb33"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a><span class="fu">qnorm</span>(<span class="fl">0.95</span>, <span class="at">mean =</span> <span class="dv">0</span>, <span class="at">sd =</span> <span class="dv">1</span>)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb34"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb34-1"><a href="#cb34-1" aria-hidden="true" tabindex="-1"></a><span class="fu">qnorm</span>(<span class="fl">0.95</span>, <span class="at">mean =</span> <span class="dv">0</span>, <span class="at">sd =</span> <span class="dv">1</span>)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 1.644854</code></pre>
 </div>
@@ -913,14 +1032,14 @@ Q(0.95) = \Phi^{-1} (0.95) \approx 1.645
 \P(Z\leq -1.645) = 0.05
 \]</span> bulunur. Kantil fonksiyonu standart normal dağılımda belirli olasılıklara karşılık gelen kritik değerlerin bulunmasında kullanışlıdır. Benzer şekilde <span class="math inline">\(p=0.90\)</span> ise standart normal dağılımda buna karşılık gelen <span class="math inline">\(z\)</span></p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb35"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a><span class="fu">qnorm</span>(<span class="fl">0.9</span>) <span class="co"># default: mean = 0, sd = 1</span></span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb36"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb36-1"><a href="#cb36-1" aria-hidden="true" tabindex="-1"></a><span class="fu">qnorm</span>(<span class="fl">0.9</span>) <span class="co"># default: mean = 0, sd = 1</span></span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 1.281552</code></pre>
 </div>
 </div>
 <p>olarak bulunur. Hangi değeri aşmama olasılığı yüzde 10’dur sorusunu cevaplayalım:</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb37"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb37-1"><a href="#cb37-1" aria-hidden="true" tabindex="-1"></a><span class="fu">qnorm</span>(<span class="fl">0.1</span>) </span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb38"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a><span class="fu">qnorm</span>(<span class="fl">0.1</span>) </span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] -1.281552</code></pre>
 </div>
@@ -929,8 +1048,8 @@ Q(0.95) = \Phi^{-1} (0.95) \approx 1.645
 \P(Z\leq -1.28) \approx 0.1,~~~~\P(Z&gt; 1.28) \approx 0.1
 \]</span> yazılabilir.</p>
 </section>
-<section id="z-tabloları-ile-normal-dağılım-olasılıklarının-hesaplanması" class="level2" data-number="10.6">
-<h2 data-number="10.6" class="anchored" data-anchor-id="z-tabloları-ile-normal-dağılım-olasılıklarının-hesaplanması"><span class="header-section-number">10.6</span> Z Tabloları ile Normal Dağılım Olasılıklarının Hesaplanması</h2>
+<section id="z-tabloları-ile-normal-dağılım-olasılıklarının-hesaplanması" class="level2" data-number="10.7">
+<h2 data-number="10.7" class="anchored" data-anchor-id="z-tabloları-ile-normal-dağılım-olasılıklarının-hesaplanması"><span class="header-section-number">10.7</span> Z Tabloları ile Normal Dağılım Olasılıklarının Hesaplanması</h2>
 <p><span class="math inline">\(X\sim N(\mu,\sigma^2)\)</span> olsun. Aşağıdaki olasılığı hesaplamak istiyoruz: <span id="eq-normalprob1"><span class="math display">\[
 \P(a&lt;X&lt;b)=\int_a^b
 \frac{1}{\sigma\sqrt{2\pi}}\exp\left(-\frac{1}{2\sigma^2}(x-\mu)^2\right)dx
@@ -1473,7 +1592,7 @@ Tablo&nbsp;10.1: Standart Normal Dağılım Olasılıkları (Z Tablosu)
 \Phi(-2) = 1-\Phi(2) = 1-0.9772=0.0228
 \]</span> olduğundan istenen olasılık <span class="math display">\[
 \P\left(-2 &lt; Z &lt; 1 \right) = \Phi(1) - \Phi(-2) = 0.8413-0.0228=0.8185
-\]</span> olur. <a href="#fig-sndinterval1" class="quarto-xref">Şekil&nbsp;<span>10.12</span></a> bu aralık olasılığını hem orijinal normal dağılım hem de standart normal dağılım üzerinde göstermektedir.</p>
+\]</span> olur. <a href="#fig-sndinterval1" class="quarto-xref">Şekil&nbsp;<span>10.15</span></a> bu aralık olasılığını hem orijinal normal dağılım hem de standart normal dağılım üzerinde göstermektedir.</p>
 <div id="fig-sndinterval1" class="quarto-layout-panel">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-sndinterval1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1505,37 +1624,37 @@ Tablo&nbsp;10.1: Standart Normal Dağılım Olasılıkları (Z Tablosu)
 </div>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-sndinterval1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Şekil&nbsp;10.12: Standart normal aralık olasılıkları
+Şekil&nbsp;10.15: Standart normal aralık olasılıkları
 </figcaption>
 </figure>
 </div>
 </div>
 </section>
-<section id="normal-dağılım-ve-gerçek-veriler" class="level2" data-number="10.7">
-<h2 data-number="10.7" class="anchored" data-anchor-id="normal-dağılım-ve-gerçek-veriler"><span class="header-section-number">10.7</span> Normal Dağılım ve Gerçek Veriler</h2>
+<section id="normal-dağılım-ve-gerçek-veriler" class="level2" data-number="10.8">
+<h2 data-number="10.8" class="anchored" data-anchor-id="normal-dağılım-ve-gerçek-veriler"><span class="header-section-number">10.8</span> Normal Dağılım ve Gerçek Veriler</h2>
 <p>Şimdiye kadar bir değişkenin normal dağıldığını varsaydık. Uygulamada bu varsayımın veriye uyup uymadığına bakmak gerekir. Basit bir yol, verinin ortalamasını ve standart sapmasını kullanarak bir normal dağılım belirlemek ve bu dağılımın verdiği olasılıkları verideki oranlarla karşılaştırmaktır. Histogramın üzerine aynı normal yoğunluk eğrisini çizmek de hızlı bir görsel kontrol sağlar. Kitapta kullandığımız veri kümelerinden (bkz. <a href="Temelk.html#tbl-veri-kumeleri" class="quarto-xref">Tablo&nbsp;<span>3.4</span></a>) üç örnek inceleyelim.</p>
 <div id="exm-normal-boy" class="theorem example">
 <p><span class="theorem-title"><strong>Örnek 10.6 (Öğrenci boyları)</strong></span> Öğrenci anketindeki kadın öğrencilerin boylarına bakalım. Önce ortalama ve standart sapmayı, sonra ortalamadan en fazla 1 ve 2 standart sapma uzaktaki öğrencilerin oranını hesaplayalım.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb39"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb39-1"><a href="#cb39-1" aria-hidden="true" tabindex="-1"></a><span class="fu">load</span>(<span class="st">"Data/ogrenci_anket.RData"</span>)</span>
-<span id="cb39-2"><a href="#cb39-2" aria-hidden="true" tabindex="-1"></a>boy_k <span class="ot">&lt;-</span> <span class="fu">na.omit</span>(ogrenci_anket<span class="sc">$</span>boy[ogrenci_anket<span class="sc">$</span>cinsiyet <span class="sc">==</span> <span class="st">"Kadın"</span>])</span>
-<span id="cb39-3"><a href="#cb39-3" aria-hidden="true" tabindex="-1"></a>ort_boy <span class="ot">&lt;-</span> <span class="fu">mean</span>(boy_k)</span>
-<span id="cb39-4"><a href="#cb39-4" aria-hidden="true" tabindex="-1"></a>ss_boy <span class="ot">&lt;-</span> <span class="fu">sd</span>(boy_k)</span>
-<span id="cb39-5"><a href="#cb39-5" aria-hidden="true" tabindex="-1"></a><span class="fu">c</span>(<span class="at">n =</span> <span class="fu">length</span>(boy_k), <span class="at">ortalama =</span> ort_boy, <span class="at">ss =</span> ss_boy)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb40"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb40-1"><a href="#cb40-1" aria-hidden="true" tabindex="-1"></a><span class="fu">load</span>(<span class="st">"Data/ogrenci_anket.RData"</span>)</span>
+<span id="cb40-2"><a href="#cb40-2" aria-hidden="true" tabindex="-1"></a>boy_k <span class="ot">&lt;-</span> <span class="fu">na.omit</span>(ogrenci_anket<span class="sc">$</span>boy[ogrenci_anket<span class="sc">$</span>cinsiyet <span class="sc">==</span> <span class="st">"Kadın"</span>])</span>
+<span id="cb40-3"><a href="#cb40-3" aria-hidden="true" tabindex="-1"></a>ort_boy <span class="ot">&lt;-</span> <span class="fu">mean</span>(boy_k)</span>
+<span id="cb40-4"><a href="#cb40-4" aria-hidden="true" tabindex="-1"></a>ss_boy <span class="ot">&lt;-</span> <span class="fu">sd</span>(boy_k)</span>
+<span id="cb40-5"><a href="#cb40-5" aria-hidden="true" tabindex="-1"></a><span class="fu">c</span>(<span class="at">n =</span> <span class="fu">length</span>(boy_k), <span class="at">ortalama =</span> ort_boy, <span class="at">ss =</span> ss_boy)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>         n   ortalama         ss 
  45.000000 165.711111   5.566222 </code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb41"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb41-1"><a href="#cb41-1" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(<span class="fu">abs</span>(boy_k <span class="sc">-</span> ort_boy) <span class="sc">&lt;=</span> ss_boy)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb42"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb42-1"><a href="#cb42-1" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(<span class="fu">abs</span>(boy_k <span class="sc">-</span> ort_boy) <span class="sc">&lt;=</span> ss_boy)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 0.6</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb43"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb43-1"><a href="#cb43-1" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(<span class="fu">abs</span>(boy_k <span class="sc">-</span> ort_boy) <span class="sc">&lt;=</span> <span class="dv">2</span> <span class="sc">*</span> ss_boy)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb44"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb44-1"><a href="#cb44-1" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(<span class="fu">abs</span>(boy_k <span class="sc">-</span> ort_boy) <span class="sc">&lt;=</span> <span class="dv">2</span> <span class="sc">*</span> ss_boy)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 0.9555556</code></pre>
 </div>
 </div>
-<p>Normal dağılıma göre bu oranların yaklaşık 0.683 ve 0.954 olması beklenir. Verideki oranlar sırasıyla 0.600 ve 0.956 olarak bulunur. Birinci oran beklenenden biraz düşüktür. Ancak 45 öğrencilik küçük bir grupta bu büyüklükte farklar olağandır. <a href="#fig-normal-boy" class="quarto-xref">Şekil&nbsp;<span>10.13</span></a> histogram ile normal eğrinin genel olarak uyumlu olduğunu gösteriyor. Örneğin boyu 170 cm’den uzun kadın öğrencilerin oranı veride 0.222, <span class="math inline">\(N(165.7,~5.6^2)\)</span> modeline göre ise 0.220 olarak hesaplanır.</p>
+<p>Normal dağılıma göre bu oranların yaklaşık 0.683 ve 0.954 olması beklenir. Verideki oranlar sırasıyla 0.600 ve 0.956 olarak bulunur. Birinci oran beklenenden biraz düşüktür. Ancak 45 öğrencilik küçük bir grupta bu büyüklükte farklar olağandır. <a href="#fig-normal-boy" class="quarto-xref">Şekil&nbsp;<span>10.16</span></a> histogram ile normal eğrinin genel olarak uyumlu olduğunu gösteriyor. Örneğin boyu 170 cm’den uzun kadın öğrencilerin oranı veride 0.222, <span class="math inline">\(N(165.7,~5.6^2)\)</span> modeline göre ise 0.220 olarak hesaplanır.</p>
 <div class="cell">
 <div class="cell-output-display">
 <div id="fig-normal-boy" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -1544,7 +1663,7 @@ Tablo&nbsp;10.1: Standart Normal Dağılım Olasılıkları (Z Tablosu)
 <img src="Normal_files/figure-html/fig-normal-boy-1.png" class="img-fluid figure-img" style="width:100.0%">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-normal-boy-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Şekil&nbsp;10.13: Kadın öğrencilerin boy dağılımı ve verinin ortalaması ile standart sapmasından elde edilen normal yoğunluk eğrisi
+Şekil&nbsp;10.16: Kadın öğrencilerin boy dağılımı ve verinin ortalaması ile standart sapmasından elde edilen normal yoğunluk eğrisi
 </figcaption>
 </figure>
 </div>
@@ -1555,28 +1674,28 @@ Tablo&nbsp;10.1: Standart Normal Dağılım Olasılıkları (Z Tablosu)
 <div id="exm-normal-gelir" class="theorem example">
 <p><span class="theorem-title"><strong>Örnek 10.7 (Hane gelirleri)</strong></span> Kitaptaki hane anakütlesinde aylık gelirin ortalaması ve standart sapmasıyla bir normal dağılım belirleyelim ve bu modelin verdiği bazı olasılıklara bakalım.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb45"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb45-1"><a href="#cb45-1" aria-hidden="true" tabindex="-1"></a><span class="fu">load</span>(<span class="st">"Data/hane_anakutle.RData"</span>)</span>
-<span id="cb45-2"><a href="#cb45-2" aria-hidden="true" tabindex="-1"></a>gelir <span class="ot">&lt;-</span> hane_anakutle<span class="sc">$</span>aylik_gelir</span>
-<span id="cb45-3"><a href="#cb45-3" aria-hidden="true" tabindex="-1"></a>ort_g <span class="ot">&lt;-</span> <span class="fu">mean</span>(gelir)</span>
-<span id="cb45-4"><a href="#cb45-4" aria-hidden="true" tabindex="-1"></a>ss_g <span class="ot">&lt;-</span> <span class="fu">sd</span>(gelir)</span>
-<span id="cb45-5"><a href="#cb45-5" aria-hidden="true" tabindex="-1"></a><span class="fu">c</span>(<span class="at">ortalama =</span> ort_g, <span class="at">ss =</span> ss_g)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb46"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb46-1"><a href="#cb46-1" aria-hidden="true" tabindex="-1"></a><span class="fu">load</span>(<span class="st">"Data/hane_anakutle.RData"</span>)</span>
+<span id="cb46-2"><a href="#cb46-2" aria-hidden="true" tabindex="-1"></a>gelir <span class="ot">&lt;-</span> hane_anakutle<span class="sc">$</span>aylik_gelir</span>
+<span id="cb46-3"><a href="#cb46-3" aria-hidden="true" tabindex="-1"></a>ort_g <span class="ot">&lt;-</span> <span class="fu">mean</span>(gelir)</span>
+<span id="cb46-4"><a href="#cb46-4" aria-hidden="true" tabindex="-1"></a>ss_g <span class="ot">&lt;-</span> <span class="fu">sd</span>(gelir)</span>
+<span id="cb46-5"><a href="#cb46-5" aria-hidden="true" tabindex="-1"></a><span class="fu">c</span>(<span class="at">ortalama =</span> ort_g, <span class="at">ss =</span> ss_g)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>ortalama       ss 
 3544.640 2889.247 </code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb47"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb47-1"><a href="#cb47-1" aria-hidden="true" tabindex="-1"></a><span class="co"># normal modele göre gelirin negatif olma olasılığı</span></span>
-<span id="cb47-2"><a href="#cb47-2" aria-hidden="true" tabindex="-1"></a><span class="fu">pnorm</span>(<span class="dv">0</span>, <span class="at">mean =</span> ort_g, <span class="at">sd =</span> ss_g)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb48"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb48-1"><a href="#cb48-1" aria-hidden="true" tabindex="-1"></a><span class="co"># normal modele göre gelirin negatif olma olasılığı</span></span>
+<span id="cb48-2"><a href="#cb48-2" aria-hidden="true" tabindex="-1"></a><span class="fu">pnorm</span>(<span class="dv">0</span>, <span class="at">mean =</span> ort_g, <span class="at">sd =</span> ss_g)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 0.1099416</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb49"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb49-1"><a href="#cb49-1" aria-hidden="true" tabindex="-1"></a><span class="co"># ortalamadan en fazla 1 standart sapma uzaktaki hanelerin oranı</span></span>
-<span id="cb49-2"><a href="#cb49-2" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(<span class="fu">abs</span>(gelir <span class="sc">-</span> ort_g) <span class="sc">&lt;=</span> ss_g)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb50"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb50-1"><a href="#cb50-1" aria-hidden="true" tabindex="-1"></a><span class="co"># ortalamadan en fazla 1 standart sapma uzaktaki hanelerin oranı</span></span>
+<span id="cb50-2"><a href="#cb50-2" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(<span class="fu">abs</span>(gelir <span class="sc">-</span> ort_g) <span class="sc">&lt;=</span> ss_g)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 0.87845</code></pre>
 </div>
 </div>
 <p>Normal modele göre bir hanenin gelirinin negatif olma olasılığı yaklaşık 0.11 olarak bulunur. Oysa gelir negatif olamaz. Ortalamadan en fazla 1 standart sapma uzaktaki hanelerin oranı da 0.683 yerine 0.878 olarak bulunur. Sağ kuyrukta ise tersi bir durum vardır. Gelirin ortalamanın 3 standart sapma üzerinde olma olasılığı normal modele göre 0.0013 iken, bu durumdaki hanelerin oranı veride 0.0167 olarak bulunur.</p>
-<p><a href="#fig-normal-gelir" class="quarto-xref">Şekil&nbsp;<span>10.14</span></a> bu uyumsuzluğu gösteriyor. Gelir gibi sağa çarpık değişkenlerde normal dağılım sol kuyrukta imkânsız değerlere olasılık verir, sağ kuyruktaki yüksek gelirleri ise olduğundan çok daha az olası gösterir. Böyle bir değişken için normal dağılımla hesaplanan olasılıklar yanıltıcı olur.</p>
+<p><a href="#fig-normal-gelir" class="quarto-xref">Şekil&nbsp;<span>10.17</span></a> bu uyumsuzluğu gösteriyor. Gelir gibi sağa çarpık değişkenlerde normal dağılım sol kuyrukta imkânsız değerlere olasılık verir, sağ kuyruktaki yüksek gelirleri ise olduğundan çok daha az olası gösterir. Böyle bir değişken için normal dağılımla hesaplanan olasılıklar yanıltıcı olur.</p>
 <div class="cell">
 <div class="cell-output-display">
 <div id="fig-normal-gelir" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -1585,7 +1704,7 @@ Tablo&nbsp;10.1: Standart Normal Dağılım Olasılıkları (Z Tablosu)
 <img src="Normal_files/figure-html/fig-normal-gelir-1.png" class="img-fluid figure-img" style="width:100.0%">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-normal-gelir-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Şekil&nbsp;10.14: Hane gelirinin histogramı ve aynı ortalama ile standart sapmaya sahip normal yoğunluk eğrisi (koyu bölge normal modelin negatif gelire verdiği olasılık)
+Şekil&nbsp;10.17: Hane gelirinin histogramı ve aynı ortalama ile standart sapmaya sahip normal yoğunluk eğrisi (koyu bölge normal modelin negatif gelire verdiği olasılık)
 </figcaption>
 </figure>
 </div>
@@ -1595,21 +1714,21 @@ Tablo&nbsp;10.1: Standart Normal Dağılım Olasılıkları (Z Tablosu)
 <div id="exm-normal-tutar" class="theorem example">
 <p><span class="theorem-title"><strong>Örnek 10.8 (Sipariş tutarları ve logaritma dönüştürmesi)</strong></span> E-ticaret verisinde giyim kategorisindeki siparişlerin tutarı da sağa çarpıktır. Bir siparişin tutarının 1000 TL’yi aşma olasılığını üç yolla hesaplayalım: verideki oranla, tutara uydurulan bir normal dağılımla ve tutarın logaritmasına uydurulan bir normal dağılımla.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb51"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb51-1"><a href="#cb51-1" aria-hidden="true" tabindex="-1"></a><span class="fu">load</span>(<span class="st">"Data/eticaret.RData"</span>)</span>
-<span id="cb51-2"><a href="#cb51-2" aria-hidden="true" tabindex="-1"></a>tutar <span class="ot">&lt;-</span> eticaret<span class="sc">$</span>tutar[eticaret<span class="sc">$</span>kategori <span class="sc">==</span> <span class="st">"Giyim"</span>]</span>
-<span id="cb51-3"><a href="#cb51-3" aria-hidden="true" tabindex="-1"></a>log_tutar <span class="ot">&lt;-</span> <span class="fu">log</span>(tutar)</span>
-<span id="cb51-4"><a href="#cb51-4" aria-hidden="true" tabindex="-1"></a><span class="co"># verideki oran</span></span>
-<span id="cb51-5"><a href="#cb51-5" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(tutar <span class="sc">&gt;</span> <span class="dv">1000</span>)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb52"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb52-1"><a href="#cb52-1" aria-hidden="true" tabindex="-1"></a><span class="fu">load</span>(<span class="st">"Data/eticaret.RData"</span>)</span>
+<span id="cb52-2"><a href="#cb52-2" aria-hidden="true" tabindex="-1"></a>tutar <span class="ot">&lt;-</span> eticaret<span class="sc">$</span>tutar[eticaret<span class="sc">$</span>kategori <span class="sc">==</span> <span class="st">"Giyim"</span>]</span>
+<span id="cb52-3"><a href="#cb52-3" aria-hidden="true" tabindex="-1"></a>log_tutar <span class="ot">&lt;-</span> <span class="fu">log</span>(tutar)</span>
+<span id="cb52-4"><a href="#cb52-4" aria-hidden="true" tabindex="-1"></a><span class="co"># verideki oran</span></span>
+<span id="cb52-5"><a href="#cb52-5" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(tutar <span class="sc">&gt;</span> <span class="dv">1000</span>)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 0.3495524</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb53"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb53-1"><a href="#cb53-1" aria-hidden="true" tabindex="-1"></a><span class="co"># tutara normal dağılım uydurulursa</span></span>
-<span id="cb53-2"><a href="#cb53-2" aria-hidden="true" tabindex="-1"></a><span class="dv">1</span> <span class="sc">-</span> <span class="fu">pnorm</span>(<span class="dv">1000</span>, <span class="at">mean =</span> <span class="fu">mean</span>(tutar), <span class="at">sd =</span> <span class="fu">sd</span>(tutar))</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb54"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb54-1"><a href="#cb54-1" aria-hidden="true" tabindex="-1"></a><span class="co"># tutara normal dağılım uydurulursa</span></span>
+<span id="cb54-2"><a href="#cb54-2" aria-hidden="true" tabindex="-1"></a><span class="dv">1</span> <span class="sc">-</span> <span class="fu">pnorm</span>(<span class="dv">1000</span>, <span class="at">mean =</span> <span class="fu">mean</span>(tutar), <span class="at">sd =</span> <span class="fu">sd</span>(tutar))</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 0.4786655</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb55"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb55-1"><a href="#cb55-1" aria-hidden="true" tabindex="-1"></a><span class="co"># tutarın logaritmasına normal dağılım uydurulursa</span></span>
-<span id="cb55-2"><a href="#cb55-2" aria-hidden="true" tabindex="-1"></a><span class="dv">1</span> <span class="sc">-</span> <span class="fu">pnorm</span>(<span class="fu">log</span>(<span class="dv">1000</span>), <span class="at">mean =</span> <span class="fu">mean</span>(log_tutar), <span class="at">sd =</span> <span class="fu">sd</span>(log_tutar))</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb56"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb56-1"><a href="#cb56-1" aria-hidden="true" tabindex="-1"></a><span class="co"># tutarın logaritmasına normal dağılım uydurulursa</span></span>
+<span id="cb56-2"><a href="#cb56-2" aria-hidden="true" tabindex="-1"></a><span class="dv">1</span> <span class="sc">-</span> <span class="fu">pnorm</span>(<span class="fu">log</span>(<span class="dv">1000</span>), <span class="at">mean =</span> <span class="fu">mean</span>(log_tutar), <span class="at">sd =</span> <span class="fu">sd</span>(log_tutar))</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 0.3454403</code></pre>
 </div>
@@ -1617,7 +1736,7 @@ Tablo&nbsp;10.1: Standart Normal Dağılım Olasılıkları (Z Tablosu)
 <p>Tutarın kendisine normal dağılım uydurduğumuzda olasılık 0.479 olarak bulunur. Bu değer verideki 0.350 oranından oldukça yüksektir. Logaritma dönüştürmesinden sonra ise sonuç 0.345 olur ve verideki orana çok yakındır.</p>
 <p>Son hesabın mantığı şudur. <span class="math inline">\(X\)</span> sipariş tutarı ve <span class="math inline">\(Y=\ln X\)</span> olsun. Logaritma artan bir fonksiyon olduğu için <span class="math inline">\(X&gt;1000\)</span> olayı <span class="math inline">\(Y&gt;\ln 1000\)</span> olayıyla aynıdır. <span class="math inline">\(Y\)</span> yaklaşık normal dağıldığına göre standartlaştırma ile <span class="math display">\[
 \P(X&gt;1000)=\P(Y&gt;\ln 1000)=1-\Phi\left(\frac{\ln 1000-\bar y}{s_y}\right)
-\]</span> yazabiliriz. Burada <span class="math inline">\(\bar y=6.639\)</span> ve <span class="math inline">\(s_y=0.676\)</span> logaritmik tutarların ortalaması ve standart sapmasıdır. Standart normal değer <span class="math inline">\(z=0.40\)</span> olarak bulunur. Logaritması normal dağılan bir değişkenin <strong>log-normal</strong> dağıldığı söylenir. <a href="#fig-normal-tutar" class="quarto-xref">Şekil&nbsp;<span>10.15</span></a> iki ölçekteki uyumu karşılaştırıyor.</p>
+\]</span> yazabiliriz. Burada <span class="math inline">\(\bar y=6.639\)</span> ve <span class="math inline">\(s_y=0.676\)</span> logaritmik tutarların ortalaması ve standart sapmasıdır. Standart normal değer <span class="math inline">\(z=0.40\)</span> olarak bulunur. Logaritması normal dağılan bir değişkenin <strong>log-normal</strong> dağıldığı söylenir. <a href="#fig-normal-tutar" class="quarto-xref">Şekil&nbsp;<span>10.18</span></a> iki ölçekteki uyumu karşılaştırıyor.</p>
 <div id="fig-normal-tutar" class="quarto-layout-panel">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-normal-tutar-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1649,21 +1768,21 @@ Tablo&nbsp;10.1: Standart Normal Dağılım Olasılıkları (Z Tablosu)
 </div>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-normal-tutar-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Şekil&nbsp;10.15: Giyim siparişlerinin tutarı ve tutarın logaritması, normal yoğunluk eğrileriyle
+Şekil&nbsp;10.18: Giyim siparişlerinin tutarı ve tutarın logaritması, normal yoğunluk eğrileriyle
 </figcaption>
 </figure>
 </div>
 </div>
-<section id="sec-normal-qq" class="level3" data-number="10.7.1">
-<h3 data-number="10.7.1" class="anchored" data-anchor-id="sec-normal-qq"><span class="header-section-number">10.7.1</span> Normal Q-Q grafiği</h3>
+<section id="sec-normal-qq" class="level3" data-number="10.8.1">
+<h3 data-number="10.8.1" class="anchored" data-anchor-id="sec-normal-qq"><span class="header-section-number">10.8.1</span> Normal Q-Q grafiği</h3>
 <p>Yukarıdaki örneklerde normal modeli veriyle birkaç olasılık üzerinden karşılaştırdık. <strong>Normal Q-Q grafiği</strong> (quantile-quantile, kantil-kantil grafiği) aynı karşılaştırmayı bütün kantiller için birden yapar. Fikir basittir: verinin kantillerini (bkz. <a href="Betimsel-sayisal.html#def-kantil" class="quarto-xref">Tanım&nbsp;<span>5.3</span></a>) normal dağılımın kantilleriyle (bkz. <a href="#def-normalkantil1" class="quarto-xref">Tanım&nbsp;<span>10.3</span></a>) karşılaştırırız.</p>
 <p><strong>Grafiği adım adım kurmak.</strong> 12 öğrencinin bir sınavdan aldığı notları düşünelim.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb57"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb57-1"><a href="#cb57-1" aria-hidden="true" tabindex="-1"></a>not <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">45</span>, <span class="dv">52</span>, <span class="dv">58</span>, <span class="dv">61</span>, <span class="dv">63</span>, <span class="dv">66</span>, <span class="dv">68</span>, <span class="dv">70</span>, <span class="dv">73</span>, <span class="dv">77</span>, <span class="dv">82</span>, <span class="dv">91</span>)</span>
-<span id="cb57-2"><a href="#cb57-2" aria-hidden="true" tabindex="-1"></a>n <span class="ot">&lt;-</span> <span class="fu">length</span>(not)</span>
-<span id="cb57-3"><a href="#cb57-3" aria-hidden="true" tabindex="-1"></a>i <span class="ot">&lt;-</span> <span class="dv">1</span><span class="sc">:</span>n</span>
-<span id="cb57-4"><a href="#cb57-4" aria-hidden="true" tabindex="-1"></a>p <span class="ot">&lt;-</span> (i <span class="sc">-</span> <span class="fl">0.5</span>) <span class="sc">/</span> n   <span class="co"># sıradaki her gözleme karşılık gelen olasılık</span></span>
-<span id="cb57-5"><a href="#cb57-5" aria-hidden="true" tabindex="-1"></a>z <span class="ot">&lt;-</span> <span class="fu">qnorm</span>(p)        <span class="co"># bu olasılıklara karşılık gelen standart normal kantiller</span></span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb58"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb58-1"><a href="#cb58-1" aria-hidden="true" tabindex="-1"></a>not <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">45</span>, <span class="dv">52</span>, <span class="dv">58</span>, <span class="dv">61</span>, <span class="dv">63</span>, <span class="dv">66</span>, <span class="dv">68</span>, <span class="dv">70</span>, <span class="dv">73</span>, <span class="dv">77</span>, <span class="dv">82</span>, <span class="dv">91</span>)</span>
+<span id="cb58-2"><a href="#cb58-2" aria-hidden="true" tabindex="-1"></a>n <span class="ot">&lt;-</span> <span class="fu">length</span>(not)</span>
+<span id="cb58-3"><a href="#cb58-3" aria-hidden="true" tabindex="-1"></a>i <span class="ot">&lt;-</span> <span class="dv">1</span><span class="sc">:</span>n</span>
+<span id="cb58-4"><a href="#cb58-4" aria-hidden="true" tabindex="-1"></a>p <span class="ot">&lt;-</span> (i <span class="sc">-</span> <span class="fl">0.5</span>) <span class="sc">/</span> n   <span class="co"># sıradaki her gözleme karşılık gelen olasılık</span></span>
+<span id="cb58-5"><a href="#cb58-5" aria-hidden="true" tabindex="-1"></a>z <span class="ot">&lt;-</span> <span class="fu">qnorm</span>(p)        <span class="co"># bu olasılıklara karşılık gelen standart normal kantiller</span></span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <div class="cell">
 <div id="tbl-qq-adim" class="cell quarto-float quarto-figure quarto-figure-center anchored">
@@ -1803,17 +1922,17 @@ x_{(i)} \approx \mu + \sigma z_i
 </div>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-qq-adim-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Şekil&nbsp;10.16: Sınav notları için normal Q-Q grafiği
+Şekil&nbsp;10.19: Sınav notları için normal Q-Q grafiği
 </figcaption>
 </figure>
 </div>
-<p>R’da aynı grafiği iki satırla çizebiliriz (<a href="#fig-qq-adim-2" class="quarto-xref">Şekil&nbsp;<span>10.16 (b)</span></a>):</p>
+<p>R’da aynı grafiği iki satırla çizebiliriz (<a href="#fig-qq-adim-2" class="quarto-xref">Şekil&nbsp;<span>10.19 (b)</span></a>):</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb58"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb58-1"><a href="#cb58-1" aria-hidden="true" tabindex="-1"></a><span class="fu">qqnorm</span>(not, <span class="at">main =</span> <span class="st">""</span>, <span class="at">xlab =</span> <span class="st">"Teorik kantiller"</span>, <span class="at">ylab =</span> <span class="st">"Örneklem kantilleri"</span>)</span>
-<span id="cb58-2"><a href="#cb58-2" aria-hidden="true" tabindex="-1"></a><span class="fu">qqline</span>(not, <span class="at">col =</span> <span class="st">"firebrick"</span>, <span class="at">lwd =</span> <span class="dv">2</span>)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb59"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb59-1"><a href="#cb59-1" aria-hidden="true" tabindex="-1"></a><span class="fu">qqnorm</span>(not, <span class="at">main =</span> <span class="st">""</span>, <span class="at">xlab =</span> <span class="st">"Teorik kantiller"</span>, <span class="at">ylab =</span> <span class="st">"Örneklem kantilleri"</span>)</span>
+<span id="cb59-2"><a href="#cb59-2" aria-hidden="true" tabindex="-1"></a><span class="fu">qqline</span>(not, <span class="at">col =</span> <span class="st">"firebrick"</span>, <span class="at">lwd =</span> <span class="dv">2</span>)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p><code>qqline()</code> fonksiyonu doğruyu verinin birinci ve üçüncü çeyrekliklerinden geçirir. Böylece uçlardaki birkaç gözlem doğrunun konumunu etkilemez ve uçlardaki sapmalar daha kolay görülür.</p>
-<p><strong>Kitaptaki verilerde Q-Q grafikleri.</strong> <a href="#fig-qq-veri" class="quarto-xref">Şekil&nbsp;<span>10.17</span></a> önceki üç örnekteki değişkenlerin Q-Q grafiklerini gösteriyor.</p>
+<p><strong>Kitaptaki verilerde Q-Q grafikleri.</strong> <a href="#fig-qq-veri" class="quarto-xref">Şekil&nbsp;<span>10.20</span></a> önceki üç örnekteki değişkenlerin Q-Q grafiklerini gösteriyor.</p>
 <div id="fig-qq-veri" class="quarto-layout-panel">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-qq-veri-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1871,13 +1990,13 @@ x_{(i)} \approx \mu + \sigma z_i
 </div>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-qq-veri-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Şekil&nbsp;10.17: Önceki örneklerdeki değişkenlerin normal Q-Q grafikleri
+Şekil&nbsp;10.20: Önceki örneklerdeki değişkenlerin normal Q-Q grafikleri
 </figcaption>
 </figure>
 </div>
-<p>Kadın öğrencilerin boylarında noktalar doğrunun çevresinde dizilmiştir (<a href="#fig-qq-veri-1" class="quarto-xref">Şekil&nbsp;<span>10.17 (a)</span></a>). Grafikte yatay basamaklar da dikkat çekiyor. Boylar tam sayı santimetre olarak bildirildiği için birçok öğrencinin boyu aynıdır. Aynı değere sahip öğrenciler grafikte aynı yükseklikte yan yana dizilir.</p>
-<p>Hane gelirinde ise noktalar bir eğri çizer (<a href="#fig-qq-veri-2" class="quarto-xref">Şekil&nbsp;<span>10.17 (b)</span></a>). Sol uçta noktalar doğrunun üstündedir, çünkü en düşük gelirler normal modelin beklediği kadar küçük değildir ve gelir sıfırın altına inemez. Sağ uçta ise noktalar doğrunun çok üstüne kıvrılır, çünkü en yüksek gelirler normal modelin beklediğinden çok daha büyüktür. Bu dışbükey biçim sağa çarpıklığın tipik görüntüsüdür. Giyim siparişlerinin tutarında da aynı biçimi görüyoruz (<a href="#fig-qq-veri-3" class="quarto-xref">Şekil&nbsp;<span>10.17 (c)</span></a>). Logaritma dönüştürmesinden sonra ise noktalar neredeyse tamamen doğrunun üzerine oturur (<a href="#fig-qq-veri-4" class="quarto-xref">Şekil&nbsp;<span>10.17 (d)</span></a>).</p>
-<p><strong>Şekilleri okumak.</strong> <a href="#fig-qq-sekiller" class="quarto-xref">Şekil&nbsp;<span>10.18</span></a> normal dağılımdan farklı biçimlerde sapan dört dağılımdan simülasyonla üretilmiş 500’er gözlemin Q-Q grafiklerini gösteriyor. <a href="#tbl-qq-okuma" class="quarto-xref">Tablo&nbsp;<span>10.3</span></a> bu biçimlerin nasıl okunacağını özetliyor.</p>
+<p>Kadın öğrencilerin boylarında noktalar doğrunun çevresinde dizilmiştir (<a href="#fig-qq-veri-1" class="quarto-xref">Şekil&nbsp;<span>10.20 (a)</span></a>). Grafikte yatay basamaklar da dikkat çekiyor. Boylar tam sayı santimetre olarak bildirildiği için birçok öğrencinin boyu aynıdır. Aynı değere sahip öğrenciler grafikte aynı yükseklikte yan yana dizilir.</p>
+<p>Hane gelirinde ise noktalar bir eğri çizer (<a href="#fig-qq-veri-2" class="quarto-xref">Şekil&nbsp;<span>10.20 (b)</span></a>). Sol uçta noktalar doğrunun üstündedir, çünkü en düşük gelirler normal modelin beklediği kadar küçük değildir ve gelir sıfırın altına inemez. Sağ uçta ise noktalar doğrunun çok üstüne kıvrılır, çünkü en yüksek gelirler normal modelin beklediğinden çok daha büyüktür. Bu dışbükey biçim sağa çarpıklığın tipik görüntüsüdür. Giyim siparişlerinin tutarında da aynı biçimi görüyoruz (<a href="#fig-qq-veri-3" class="quarto-xref">Şekil&nbsp;<span>10.20 (c)</span></a>). Logaritma dönüştürmesinden sonra ise noktalar neredeyse tamamen doğrunun üzerine oturur (<a href="#fig-qq-veri-4" class="quarto-xref">Şekil&nbsp;<span>10.20 (d)</span></a>).</p>
+<p><strong>Şekilleri okumak.</strong> <a href="#fig-qq-sekiller" class="quarto-xref">Şekil&nbsp;<span>10.21</span></a> normal dağılımdan farklı biçimlerde sapan dört dağılımdan simülasyonla üretilmiş 500’er gözlemin Q-Q grafiklerini gösteriyor. <a href="#tbl-qq-okuma" class="quarto-xref">Tablo&nbsp;<span>10.3</span></a> bu biçimlerin nasıl okunacağını özetliyor.</p>
 <div id="fig-qq-sekiller" class="quarto-layout-panel">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-qq-sekiller-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1935,7 +2054,7 @@ x_{(i)} \approx \mu + \sigma z_i
 </div>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-qq-sekiller-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Şekil&nbsp;10.18: Normal dağılımdan farklı biçimlerde sapan dağılımların Q-Q grafikleri (simülasyon, n = 500)
+Şekil&nbsp;10.21: Normal dağılımdan farklı biçimlerde sapan dağılımların Q-Q grafikleri (simülasyon, n = 500)
 </figcaption>
 </figure>
 </div>
@@ -1986,7 +2105,7 @@ Tablo&nbsp;10.3: Normal Q-Q grafiğini okumak
 </div>
 </figure>
 </div>
-<p><strong>Küçük örneklemlerde temkinli olmak.</strong> Aşağıdaki altı grafiğin (<a href="#fig-qq-kucuk" class="quarto-xref">Şekil&nbsp;<span>10.19</span></a>) her biri, ortalaması ve standart sapması kadın öğrencilerin boylarına eşit olan normal bir anakütleden çekilmiş 45 gözlemlik bir örneklemden çizilmiştir.</p>
+<p><strong>Küçük örneklemlerde temkinli olmak.</strong> Aşağıdaki altı grafiğin (<a href="#fig-qq-kucuk" class="quarto-xref">Şekil&nbsp;<span>10.22</span></a>) her biri, ortalaması ve standart sapması kadın öğrencilerin boylarına eşit olan normal bir anakütleden çekilmiş 45 gözlemlik bir örneklemden çizilmiştir.</p>
 <div id="fig-qq-kucuk" class="quarto-layout-panel">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-qq-kucuk-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -2068,16 +2187,16 @@ Tablo&nbsp;10.3: Normal Q-Q grafiğini okumak
 </div>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-qq-kucuk-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Şekil&nbsp;10.19: Normal bir anakütleden çekilmiş 45 gözlemlik altı örneklemin Q-Q grafikleri
+Şekil&nbsp;10.22: Normal bir anakütleden çekilmiş 45 gözlemlik altı örneklemin Q-Q grafikleri
 </figcaption>
 </figure>
 </div>
-<p>Bu örneklemlerin hepsi gerçekten normal bir anakütleden gelmektedir. Yine de bazılarında uçtaki noktalar doğrudan belirgin biçimde ayrılıyor. 45 gözlemlik bir örneklemde bu tür dalgalanmalar olağandır. Kadın öğrencilerin boylarına ait grafik de (<a href="#fig-qq-veri-1" class="quarto-xref">Şekil&nbsp;<span>10.17 (a)</span></a>) bu altı grafikten pek farklı görünmüyor. Gözlem sayısı arttıkça rastlantısal dalgalanmalar azalır. Gelir ve tutar örneklerindeki gibi binlerce gözlemde görülen sistematik kıvrılmalar ise dağılımın biçimi hakkında güvenilir bilgi verir.</p>
+<p>Bu örneklemlerin hepsi gerçekten normal bir anakütleden gelmektedir. Yine de bazılarında uçtaki noktalar doğrudan belirgin biçimde ayrılıyor. 45 gözlemlik bir örneklemde bu tür dalgalanmalar olağandır. Kadın öğrencilerin boylarına ait grafik de (<a href="#fig-qq-veri-1" class="quarto-xref">Şekil&nbsp;<span>10.20 (a)</span></a>) bu altı grafikten pek farklı görünmüyor. Gözlem sayısı arttıkça rastlantısal dalgalanmalar azalır. Gelir ve tutar örneklerindeki gibi binlerce gözlemde görülen sistematik kıvrılmalar ise dağılımın biçimi hakkında güvenilir bilgi verir.</p>
 <p>Bu yüzden bir Q-Q grafiğine bakarak “veri normal dağılıyor” ya da “normal dağılmıyor” diye kesin konuşamayız. Grafik bize sapmanın biçimini ve büyüklüğünü gösterir. Gözlenen sapmanın örneklemin rastlantısallığıyla açıklanıp açıklanamayacağına karar vermek için Kısım II’de göreceğimiz sınamalara ihtiyaç duyarız.</p>
 </section>
 </section>
-<section id="çözümlü-alıştırmalar" class="level2" data-number="10.8">
-<h2 data-number="10.8" class="anchored" data-anchor-id="çözümlü-alıştırmalar"><span class="header-section-number">10.8</span> Çözümlü Alıştırmalar</h2>
+<section id="çözümlü-alıştırmalar" class="level2" data-number="10.9">
+<h2 data-number="10.9" class="anchored" data-anchor-id="çözümlü-alıştırmalar"><span class="header-section-number">10.9</span> Çözümlü Alıştırmalar</h2>
 <div id="exr-normal-ex1" class="theorem exercise">
 <p><span class="theorem-title"><strong>Alıştırma 10.1</strong></span> Standart normal dağılım tablosunu kullanarak aşağıdaki olasılıkları hesaplayınız ve yoğunluk fonksiyonu üzerinde gösteriniz:</p>
 <ol type="a">
@@ -2095,8 +2214,8 @@ Tablo&nbsp;10.3: Normal Q-Q grafiğini okumak
            &amp;=&amp; 1-0.8051\\
            &amp;=&amp; 0.1949
 \end{array}
-\]</span> olarak bulunur (bkz. <a href="#fig-normalex1-1" class="quarto-xref">Şekil&nbsp;<span>10.20 (a)</span></a>)</p>
-<p><strong>b)</strong> (bkz. <a href="#fig-normalex1-2" class="quarto-xref">Şekil&nbsp;<span>10.20 (b)</span></a>)</p>
+\]</span> olarak bulunur (bkz. <a href="#fig-normalex1-1" class="quarto-xref">Şekil&nbsp;<span>10.23 (a)</span></a>)</p>
+<p><strong>b)</strong> (bkz. <a href="#fig-normalex1-2" class="quarto-xref">Şekil&nbsp;<span>10.23 (b)</span></a>)</p>
 <p><span class="math display">\[
 \begin{array}{lll}
 \P(Z&gt;1.24) &amp;=&amp; 1-\P(Z\leq 1.24)    \\
@@ -2105,7 +2224,7 @@ Tablo&nbsp;10.3: Normal Q-Q grafiğini okumak
            &amp;=&amp; 0.1075
 \end{array}
 \]</span></p>
-<p><strong>c)</strong> (bkz. <a href="#fig-normalex1-3" class="quarto-xref">Şekil&nbsp;<span>10.20 (c)</span></a>)</p>
+<p><strong>c)</strong> (bkz. <a href="#fig-normalex1-3" class="quarto-xref">Şekil&nbsp;<span>10.23 (c)</span></a>)</p>
 <p><span class="math display">\[
 \begin{array}{lll}
 \P(-0.86&lt;Z&lt;1.24)  &amp;=&amp;  F_Z(1.24)-F_Z(-0.86)    \\
@@ -2114,7 +2233,7 @@ Tablo&nbsp;10.3: Normal Q-Q grafiğini okumak
            &amp;=&amp;  0.6976
 \end{array}
 \]</span></p>
-<p><strong>d)</strong> (bkz. <a href="#fig-normalex1-4" class="quarto-xref">Şekil&nbsp;<span>10.20 (d)</span></a>)</p>
+<p><strong>d)</strong> (bkz. <a href="#fig-normalex1-4" class="quarto-xref">Şekil&nbsp;<span>10.23 (d)</span></a>)</p>
 <p><span class="math display">\[
 \begin{array}{lll}
 \P(|Z|&gt;1)  &amp;=&amp;  \P(Z&lt;-1)+\P(Z&gt;1)     \\
@@ -2180,7 +2299,7 @@ Tablo&nbsp;10.3: Normal Q-Q grafiğini okumak
 </div>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-normalex1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Şekil&nbsp;10.20: Çözümlü alıştırma 1
+Şekil&nbsp;10.23: Çözümlü alıştırma 1
 </figcaption>
 </figure>
 </div>
@@ -2194,7 +2313,7 @@ Tablo&nbsp;10.3: Normal Q-Q grafiğini okumak
 <li><span class="math inline">\(\P(-1&lt;Z&lt;k) = 0.60\)</span></li>
 </ol>
 <p><strong>Çözüm</strong>:</p>
-<p><strong>a)</strong> <span class="math inline">\(\P(Z\leq k)=0.85\)</span> eşitliğini sağlayan <span class="math inline">\(k\)</span> değerini Z tablosunu kullanarak ya da <code>R</code> ile bulabiliriz (bkz. <a href="#fig-normalex2a" class="quarto-xref">Şekil&nbsp;<span>10.21</span></a>). Tabloda 0.85’e en yakın iki değer aşağıdadır. Buna göre <span class="math inline">\(k\)</span> sayısı <span class="math inline">\(1.03\)</span> ile <span class="math inline">\(1.04\)</span> arasındadır: <span class="math display">\[
+<p><strong>a)</strong> <span class="math inline">\(\P(Z\leq k)=0.85\)</span> eşitliğini sağlayan <span class="math inline">\(k\)</span> değerini Z tablosunu kullanarak ya da <code>R</code> ile bulabiliriz (bkz. <a href="#fig-normalex2a" class="quarto-xref">Şekil&nbsp;<span>10.24</span></a>). Tabloda 0.85’e en yakın iki değer aşağıdadır. Buna göre <span class="math inline">\(k\)</span> sayısı <span class="math inline">\(1.03\)</span> ile <span class="math inline">\(1.04\)</span> arasındadır: <span class="math display">\[
 \P(Z\leq 1.03)=0.8485
 \]</span> <span class="math display">\[
 \P(Z\leq 1.04)=0.8508
@@ -2211,7 +2330,7 @@ k=1.03 + \frac{(0.85-0.8485)}{(0.8508-0.8485)}\cdot(1.04-1.03)
 k = 1.03+\frac{0.0015}{0.0023}\cdot (0.01)\approx 1.0365
 \]</span> <code>R</code> <code>pnorm()</code> fonksiyonu ile bu değerden daha küçük bir sayı çekme olasılığının</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb59"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb59-1"><a href="#cb59-1" aria-hidden="true" tabindex="-1"></a><span class="fu">pnorm</span>(<span class="fl">1.0365</span>)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb60"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb60-1"><a href="#cb60-1" aria-hidden="true" tabindex="-1"></a><span class="fu">pnorm</span>(<span class="fl">1.0365</span>)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 0.8500155</code></pre>
 </div>
@@ -2219,15 +2338,15 @@ k = 1.03+\frac{0.0015}{0.0023}\cdot (0.01)\approx 1.0365
 <p>yaklaşık olarak 0.85 olduğunu görebiliriz.</p>
 <p>Normal dağılım kantil fonksiyonu ile doğrudan da bulabiliriz:</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb61"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb61-1"><a href="#cb61-1" aria-hidden="true" tabindex="-1"></a>k <span class="ot">&lt;-</span> <span class="fu">qnorm</span>(<span class="fl">0.85</span>)</span>
-<span id="cb61-2"><a href="#cb61-2" aria-hidden="true" tabindex="-1"></a>k</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb62"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb62-1"><a href="#cb62-1" aria-hidden="true" tabindex="-1"></a>k <span class="ot">&lt;-</span> <span class="fu">qnorm</span>(<span class="fl">0.85</span>)</span>
+<span id="cb62-2"><a href="#cb62-2" aria-hidden="true" tabindex="-1"></a>k</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 1.036433</code></pre>
 </div>
 </div>
 <p>Gerçekten de <span class="math inline">\(Z\)</span>’nin <span class="math inline">\(1.036433\)</span> değerinden daha küçük olma olasılığı tam olarak 0.85’tir:</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb63"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb63-1"><a href="#cb63-1" aria-hidden="true" tabindex="-1"></a><span class="fu">pnorm</span>(k)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb64"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb64-1"><a href="#cb64-1" aria-hidden="true" tabindex="-1"></a><span class="fu">pnorm</span>(k)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 0.85</code></pre>
 </div>
@@ -2240,7 +2359,7 @@ k = 1.03+\frac{0.0015}{0.0023}\cdot (0.01)\approx 1.0365
 <img src="Normal_files/figure-html/fig-normalex2a-1.png" class="img-fluid figure-img" style="width:100.0%">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-normalex2a-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Şekil&nbsp;10.21: Çözümlü alıştırma 2(a): <span class="math inline">\(\P(Z\leq k)=0.85\)</span> olmasını sağlayan <span class="math inline">\(k\)</span> değeri
+Şekil&nbsp;10.24: Çözümlü alıştırma 2(a): <span class="math inline">\(\P(Z\leq k)=0.85\)</span> olmasını sağlayan <span class="math inline">\(k\)</span> değeri
 </figcaption>
 </figure>
 </div>
@@ -2250,7 +2369,7 @@ k = 1.03+\frac{0.0015}{0.0023}\cdot (0.01)\approx 1.0365
 \P(Z&gt;k)=1-\P(Z\leq k)=1-\Phi(k)=0.25
 \]</span> ve <span class="math display">\[
 \P(Z\leq k)=\Phi(k)=0.75
-\]</span> olmasını sağlayan <span class="math inline">\(k\)</span> değerini bulacağız (bkz. <a href="#fig-normalex2b" class="quarto-xref">Şekil&nbsp;<span>10.22</span></a>).</p>
+\]</span> olmasını sağlayan <span class="math inline">\(k\)</span> değerini bulacağız (bkz. <a href="#fig-normalex2b" class="quarto-xref">Şekil&nbsp;<span>10.25</span></a>).</p>
 <div class="cell">
 <div class="cell-output-display">
 <div id="fig-normalex2b" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -2259,14 +2378,14 @@ k = 1.03+\frac{0.0015}{0.0023}\cdot (0.01)\approx 1.0365
 <img src="Normal_files/figure-html/fig-normalex2b-1.png" class="img-fluid figure-img" style="width:100.0%">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-normalex2b-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Şekil&nbsp;10.22: Çözümlü alıştırma 2(b): <span class="math inline">\(\P(Z &gt; k)=0.25\)</span> olmasını sağlayan <span class="math inline">\(k\)</span> değeri
+Şekil&nbsp;10.25: Çözümlü alıştırma 2(b): <span class="math inline">\(\P(Z &gt; k)=0.25\)</span> olmasını sağlayan <span class="math inline">\(k\)</span> değeri
 </figcaption>
 </figure>
 </div>
 </div>
 </div>
 <p><span class="math inline">\(Z\)</span> tablosundan 0.75 olasılığının 0.7486 ile 0.7517 arasında olduğunu görüyoruz. Bunlara karşılık gelen değerler 0.67 ile 0.68’dir. Öyleyse yaklaşık olarak <span class="math inline">\(k=0.675\)</span> diyebiliriz.</p>
-<p><strong>c)</strong> <span class="math inline">\(\P(|Z|&lt;k)=0.90\)</span> eşitliğini sağlayan <span class="math inline">\(k\)</span>’yi bulmamız isteniyor (bkz. <a href="#fig-normalex2c" class="quarto-xref">Şekil&nbsp;<span>10.23</span></a>). Bu aralık aşağıdaki gibi yazılabilir: <span class="math display">\[
+<p><strong>c)</strong> <span class="math inline">\(\P(|Z|&lt;k)=0.90\)</span> eşitliğini sağlayan <span class="math inline">\(k\)</span>’yi bulmamız isteniyor (bkz. <a href="#fig-normalex2c" class="quarto-xref">Şekil&nbsp;<span>10.26</span></a>). Bu aralık aşağıdaki gibi yazılabilir: <span class="math display">\[
 \P(-k&lt;Z&lt;k)=\Phi(k)-\Phi(-k)=0.90
 \]</span> Simetri gereği <span class="math inline">\(\Phi(-k)=1-\Phi(k)\)</span> olduğundan <span class="math display">\[
 \Phi(k)-[1-\Phi(k)]=2\Phi(k)-1=0.90
@@ -2292,7 +2411,7 @@ k = 1.03+\frac{0.0015}{0.0023}\cdot (0.01)\approx 1.0365
 <img src="Normal_files/figure-html/fig-normalex2c-1.png" class="img-fluid figure-img" style="width:100.0%">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-normalex2c-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Şekil&nbsp;10.23: Çözümlü alıştırma 2(c): <span class="math inline">\(\P(|Z| &lt; k) = 0.90\)</span> olmasını sağlayan <span class="math inline">\(k\)</span> değeri
+Şekil&nbsp;10.26: Çözümlü alıştırma 2(c): <span class="math inline">\(\P(|Z| &lt; k) = 0.90\)</span> olmasını sağlayan <span class="math inline">\(k\)</span> değeri
 </figcaption>
 </figure>
 </div>
@@ -2300,13 +2419,13 @@ k = 1.03+\frac{0.0015}{0.0023}\cdot (0.01)\approx 1.0365
 </div>
 <p><code>R</code> ile <span class="math inline">\(k\)</span>’yi bulmak için <code>qnorm()</code> fonksiyonunu kullanabiliriz:</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb65"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb65-1"><a href="#cb65-1" aria-hidden="true" tabindex="-1"></a><span class="fu">qnorm</span>(<span class="fl">0.95</span>)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb66"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb66-1"><a href="#cb66-1" aria-hidden="true" tabindex="-1"></a><span class="fu">qnorm</span>(<span class="fl">0.95</span>)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 1.644854</code></pre>
 </div>
 </div>
 <p><code>qnorm(0.95)</code> komutu standart normal dağılımın %95 yüzdeliğini verir: hangi sayıdan daha küçük olma olasılığı %95’tir ya da hangi sayıdan büyük olma olasılığı %5’tir?</p>
-<p><strong>d)</strong> <span class="math inline">\(\P(-1&lt;Z&lt;k) = 0.60\)</span> eşitliğindeki <span class="math inline">\(k\)</span> değerini bulalım (bkz. <a href="#fig-normalex2d" class="quarto-xref">Şekil&nbsp;<span>10.24</span></a>). Standart normal dağılımda <span class="math inline">\(-1\)</span> ile <span class="math inline">\(k\)</span> arasındaki alanın <span class="math inline">\(0.6\)</span> olmasını istiyoruz: <span class="math display">\[
+<p><strong>d)</strong> <span class="math inline">\(\P(-1&lt;Z&lt;k) = 0.60\)</span> eşitliğindeki <span class="math inline">\(k\)</span> değerini bulalım (bkz. <a href="#fig-normalex2d" class="quarto-xref">Şekil&nbsp;<span>10.27</span></a>). Standart normal dağılımda <span class="math inline">\(-1\)</span> ile <span class="math inline">\(k\)</span> arasındaki alanın <span class="math inline">\(0.6\)</span> olmasını istiyoruz: <span class="math display">\[
 \P(-1&lt;Z&lt;k) = \Phi(k)-\Phi(-1) =  0.60
 \]</span> <span class="math inline">\(\Phi(-1)=1-\Phi(1)=1-0.8413=0.1587\)</span> olduğuna göre <span class="math display">\[
 \Phi(k)-0.1587 =  0.60
@@ -2325,7 +2444,7 @@ k = 1.03+\frac{0.0015}{0.0023}\cdot (0.01)\approx 1.0365
 <img src="Normal_files/figure-html/fig-normalex2d-1.png" class="img-fluid figure-img" style="width:100.0%">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-normalex2d-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Şekil&nbsp;10.24: Çözümlü alıştırma 2(d): <span class="math inline">\(\P(-1 &lt; Z &lt; k) = 0.60\)</span> olmasını sağlayan <span class="math inline">\(k\)</span> değeri
+Şekil&nbsp;10.27: Çözümlü alıştırma 2(d): <span class="math inline">\(\P(-1 &lt; Z &lt; k) = 0.60\)</span> olmasını sağlayan <span class="math inline">\(k\)</span> değeri
 </figcaption>
 </figure>
 </div>
@@ -2488,7 +2607,7 @@ Sonuç olarak <span class="math inline">\(Z\)</span> tablosunu kullanarak <span 
 \]</span> bulunur.</p>
 <p><code>R</code>’da binom birikimli dağılım fonksiyonunu kullanarak tam sonuçla karşılaştıralım. <span class="math inline">\(\P(40\leq X\leq 60)=F(60)-F(39)\)</span> olduğuna dikkat ediniz. <code>pbinom(40, 100, 0.5)</code> çıkarılsaydı 40 değeri de aralığın dışında kalırdı:</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb67"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb67-1"><a href="#cb67-1" aria-hidden="true" tabindex="-1"></a><span class="fu">pbinom</span>(<span class="dv">60</span>, <span class="dv">100</span>, <span class="fl">0.5</span>) <span class="sc">-</span> <span class="fu">pbinom</span>(<span class="dv">39</span>, <span class="dv">100</span>, <span class="fl">0.5</span>)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb68"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb68-1"><a href="#cb68-1" aria-hidden="true" tabindex="-1"></a><span class="fu">pbinom</span>(<span class="dv">60</span>, <span class="dv">100</span>, <span class="fl">0.5</span>) <span class="sc">-</span> <span class="fu">pbinom</span>(<span class="dv">39</span>, <span class="dv">100</span>, <span class="fl">0.5</span>)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 0.9647998</code></pre>
 </div>
@@ -2506,21 +2625,21 @@ Sonuç olarak <span class="math inline">\(Z\)</span> tablosunu kullanarak <span 
 <p><strong>Çözüm</strong>:</p>
 <p><strong>a)</strong> Veriyi yükleyip özet ölçüleri hesaplayalım. İlk günün getirisi hesaplanamadığı için eksiktir, onu çıkarıyoruz.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb69"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb69-1"><a href="#cb69-1" aria-hidden="true" tabindex="-1"></a><span class="fu">load</span>(<span class="st">"Data/bist100.rda"</span>)</span>
-<span id="cb69-2"><a href="#cb69-2" aria-hidden="true" tabindex="-1"></a>getiri <span class="ot">&lt;-</span> <span class="fu">na.omit</span>(bist100<span class="sc">$</span>getiri)</span>
-<span id="cb69-3"><a href="#cb69-3" aria-hidden="true" tabindex="-1"></a>ort_r <span class="ot">&lt;-</span> <span class="fu">mean</span>(getiri)</span>
-<span id="cb69-4"><a href="#cb69-4" aria-hidden="true" tabindex="-1"></a>ss_r <span class="ot">&lt;-</span> <span class="fu">sd</span>(getiri)</span>
-<span id="cb69-5"><a href="#cb69-5" aria-hidden="true" tabindex="-1"></a>carpiklik_r <span class="ot">&lt;-</span> <span class="fu">mean</span>((getiri <span class="sc">-</span> ort_r)<span class="sc">^</span><span class="dv">3</span>) <span class="sc">/</span> ss_r<span class="sc">^</span><span class="dv">3</span></span>
-<span id="cb69-6"><a href="#cb69-6" aria-hidden="true" tabindex="-1"></a>basiklik_r <span class="ot">&lt;-</span> <span class="fu">mean</span>((getiri <span class="sc">-</span> ort_r)<span class="sc">^</span><span class="dv">4</span>) <span class="sc">/</span> ss_r<span class="sc">^</span><span class="dv">4</span></span>
-<span id="cb69-7"><a href="#cb69-7" aria-hidden="true" tabindex="-1"></a><span class="fu">c</span>(<span class="at">n =</span> <span class="fu">length</span>(getiri), <span class="at">ortalama =</span> ort_r, <span class="at">ss =</span> ss_r,</span>
-<span id="cb69-8"><a href="#cb69-8" aria-hidden="true" tabindex="-1"></a>  <span class="at">carpiklik =</span> carpiklik_r, <span class="at">basiklik =</span> basiklik_r)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb70"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb70-1"><a href="#cb70-1" aria-hidden="true" tabindex="-1"></a><span class="fu">load</span>(<span class="st">"Data/bist100.rda"</span>)</span>
+<span id="cb70-2"><a href="#cb70-2" aria-hidden="true" tabindex="-1"></a>getiri <span class="ot">&lt;-</span> <span class="fu">na.omit</span>(bist100<span class="sc">$</span>getiri)</span>
+<span id="cb70-3"><a href="#cb70-3" aria-hidden="true" tabindex="-1"></a>ort_r <span class="ot">&lt;-</span> <span class="fu">mean</span>(getiri)</span>
+<span id="cb70-4"><a href="#cb70-4" aria-hidden="true" tabindex="-1"></a>ss_r <span class="ot">&lt;-</span> <span class="fu">sd</span>(getiri)</span>
+<span id="cb70-5"><a href="#cb70-5" aria-hidden="true" tabindex="-1"></a>carpiklik_r <span class="ot">&lt;-</span> <span class="fu">mean</span>((getiri <span class="sc">-</span> ort_r)<span class="sc">^</span><span class="dv">3</span>) <span class="sc">/</span> ss_r<span class="sc">^</span><span class="dv">3</span></span>
+<span id="cb70-6"><a href="#cb70-6" aria-hidden="true" tabindex="-1"></a>basiklik_r <span class="ot">&lt;-</span> <span class="fu">mean</span>((getiri <span class="sc">-</span> ort_r)<span class="sc">^</span><span class="dv">4</span>) <span class="sc">/</span> ss_r<span class="sc">^</span><span class="dv">4</span></span>
+<span id="cb70-7"><a href="#cb70-7" aria-hidden="true" tabindex="-1"></a><span class="fu">c</span>(<span class="at">n =</span> <span class="fu">length</span>(getiri), <span class="at">ortalama =</span> ort_r, <span class="at">ss =</span> ss_r,</span>
+<span id="cb70-8"><a href="#cb70-8" aria-hidden="true" tabindex="-1"></a>  <span class="at">carpiklik =</span> carpiklik_r, <span class="at">basiklik =</span> basiklik_r)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>            n      ortalama            ss     carpiklik      basiklik 
 4695.00000000    0.05484844    1.68758654   -0.39812258    8.06343961 </code></pre>
 </div>
 </div>
 <p>Ortalama günlük getiri yaklaşık yüzde 0.05, standart sapma ise 1.69 puandır. Çarpıklık katsayısı -0.40 olarak bulunur. Negatif çarpıklık, sol kuyruğun, yani büyük düşüşlerin, sağ kuyruğa göre biraz daha uzun olduğuna işaret eder. Basıklık katsayısı ise 8.06 olup normal dağılımın 3 değerinin çok üzerindedir (bkz. <a href="Betimsel-sayisal.html#exm-kurtosis1" class="quarto-xref">Örnek&nbsp;<span>5.31</span></a>). Getirilerin dağılımı belirgin biçimde kalın kuyrukludur (leptokurtik).</p>
-<p><strong>b)</strong> <a href="#fig-bist-normal" class="quarto-xref">Şekil&nbsp;<span>10.25</span></a> histogramı ve Q-Q grafiğini gösteriyor.</p>
+<p><strong>b)</strong> <a href="#fig-bist-normal" class="quarto-xref">Şekil&nbsp;<span>10.28</span></a> histogramı ve Q-Q grafiğini gösteriyor.</p>
 <div id="fig-bist-normal" class="quarto-layout-panel">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-bist-normal-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -2552,28 +2671,28 @@ Sonuç olarak <span class="math inline">\(Z\)</span> tablosunu kullanarak <span 
 </div>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-bist-normal-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Şekil&nbsp;10.25: BIST100 günlük getirileri ve normal dağılım
+Şekil&nbsp;10.28: BIST100 günlük getirileri ve normal dağılım
 </figcaption>
 </figure>
 </div>
 <p>Histogramda getirilerin tepe noktası normal eğriden daha yüksektir. Eğrinin omuzlarında ise normal modelin beklediğinden daha az gözlem vardır. Nitekim getirinin ortalamadan en fazla 1 standart sapma uzakta olduğu günlerin oranı 0.761 olarak bulunur. Normal dağılımda bu oran 0.683 olurdu. Kuyruklar histogramda zor seçilir, ama Q-Q grafiği onları açıkça gösterir. Sol uçta noktalar doğrunun altına, sağ uçta üstüne kaçar. Bu S biçimi kalın kuyruklu dağılımların tipik görüntüsüdür (bkz. <a href="#tbl-qq-okuma" class="quarto-xref">Tablo&nbsp;<span>10.3</span></a>).</p>
 <p><strong>c)</strong> Kuyruk olasılıklarını veriden ve normal modelden hesaplayalım.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb71"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb71-1"><a href="#cb71-1" aria-hidden="true" tabindex="-1"></a><span class="co"># ortalamadan 3 standart sapmadan fazla sapan günlerin oranı: veri ve normal model</span></span>
-<span id="cb71-2"><a href="#cb71-2" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(<span class="fu">abs</span>(getiri <span class="sc">-</span> ort_r) <span class="sc">&gt;</span> <span class="dv">3</span> <span class="sc">*</span> ss_r)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb72"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb72-1"><a href="#cb72-1" aria-hidden="true" tabindex="-1"></a><span class="co"># ortalamadan 3 standart sapmadan fazla sapan günlerin oranı: veri ve normal model</span></span>
+<span id="cb72-2"><a href="#cb72-2" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(<span class="fu">abs</span>(getiri <span class="sc">-</span> ort_r) <span class="sc">&gt;</span> <span class="dv">3</span> <span class="sc">*</span> ss_r)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 0.01235357</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb73"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb73-1"><a href="#cb73-1" aria-hidden="true" tabindex="-1"></a><span class="dv">2</span> <span class="sc">*</span> <span class="fu">pnorm</span>(<span class="sc">-</span><span class="dv">3</span>)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb74"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb74-1"><a href="#cb74-1" aria-hidden="true" tabindex="-1"></a><span class="dv">2</span> <span class="sc">*</span> <span class="fu">pnorm</span>(<span class="sc">-</span><span class="dv">3</span>)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 0.002699796</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb75"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb75-1"><a href="#cb75-1" aria-hidden="true" tabindex="-1"></a><span class="co"># getirinin %5'ten fazla düştüğü günlerin oranı: veri ve normal model</span></span>
-<span id="cb75-2"><a href="#cb75-2" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(getiri <span class="sc">&lt;</span> <span class="sc">-</span><span class="dv">5</span>)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb76"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb76-1"><a href="#cb76-1" aria-hidden="true" tabindex="-1"></a><span class="co"># getirinin %5'ten fazla düştüğü günlerin oranı: veri ve normal model</span></span>
+<span id="cb76-2"><a href="#cb76-2" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(getiri <span class="sc">&lt;</span> <span class="sc">-</span><span class="dv">5</span>)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 0.008519702</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb77"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb77-1"><a href="#cb77-1" aria-hidden="true" tabindex="-1"></a><span class="fu">pnorm</span>(<span class="sc">-</span><span class="dv">5</span>, <span class="at">mean =</span> ort_r, <span class="at">sd =</span> ss_r)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb78"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb78-1"><a href="#cb78-1" aria-hidden="true" tabindex="-1"></a><span class="fu">pnorm</span>(<span class="sc">-</span><span class="dv">5</span>, <span class="at">mean =</span> ort_r, <span class="at">sd =</span> ss_r)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 0.001370821</code></pre>
 </div>
@@ -2581,12 +2700,12 @@ Sonuç olarak <span class="math inline">\(Z\)</span> tablosunu kullanarak <span 
 <p>Normal modele göre 4695 işlem gününün yaklaşık 13 gününde getirinin ortalamadan 3 standart sapmadan fazla sapması beklenir. Veride bu durum 58 gün yaşanmıştır. Bir günde %5’ten fazla düşüş için fark daha da büyüktür. Normal model bu olayın yaklaşık 6 gün yaşanmasını beklerken veride 40 gün vardır. Bir yılda yaklaşık 252 işlem günü olduğunu düşünürsek, normal modele göre böyle bir düşüş ortalama 2.9 yılda bir yaşanır. Veride ise yılda ortalama 2.1 kez yaşanmıştır.</p>
 <p><strong>d)</strong> Alt kuyruktaki kantilleri karşılaştıralım. Finansta bu kantiller bir günde belirli bir olasılıkla karşılaşılabilecek en büyük kaybın ölçüsü olarak kullanılır.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb79"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb79-1"><a href="#cb79-1" aria-hidden="true" tabindex="-1"></a><span class="fu">quantile</span>(getiri, <span class="fu">c</span>(<span class="fl">0.01</span>, <span class="fl">0.05</span>))</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb80"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb80-1"><a href="#cb80-1" aria-hidden="true" tabindex="-1"></a><span class="fu">quantile</span>(getiri, <span class="fu">c</span>(<span class="fl">0.01</span>, <span class="fl">0.05</span>))</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>       1%        5% 
 -4.608372 -2.616866 </code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb81"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb81-1"><a href="#cb81-1" aria-hidden="true" tabindex="-1"></a><span class="fu">qnorm</span>(<span class="fu">c</span>(<span class="fl">0.01</span>, <span class="fl">0.05</span>), <span class="at">mean =</span> ort_r, <span class="at">sd =</span> ss_r)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb82"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb82-1"><a href="#cb82-1" aria-hidden="true" tabindex="-1"></a><span class="fu">qnorm</span>(<span class="fu">c</span>(<span class="fl">0.01</span>, <span class="fl">0.05</span>), <span class="at">mean =</span> ort_r, <span class="at">sd =</span> ss_r)</span></code></pre></div><button title="Kopyalayın" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] -3.871065 -2.720984</code></pre>
 </div>
@@ -2595,8 +2714,8 @@ Sonuç olarak <span class="math inline">\(Z\)</span> tablosunu kullanarak <span 
 <p>Kalın kuyrukların önemli bir nedeni oynaklığın zaman içinde değişmesidir. Sakin dönemlerde günlük getiriler küçük, kriz dönemlerinde ise büyük olur. Farklı oynaklık dönemlerinden gelen gözlemleri bir araya getirdiğimizde, tek bir normal dağılımdan daha sivri ve daha kalın kuyruklu bir dağılım ortaya çıkar. Bu tür zaman serisi özellikleri finansal ekonometri derslerinin konusudur.</p>
 </div>
 </section>
-<section id="problemler" class="level2" data-number="10.9">
-<h2 data-number="10.9" class="anchored" data-anchor-id="problemler"><span class="header-section-number">10.9</span> Problemler</h2>
+<section id="problemler" class="level2" data-number="10.10">
+<h2 data-number="10.10" class="anchored" data-anchor-id="problemler"><span class="header-section-number">10.10</span> Problemler</h2>
 <div id="cnj-normal-z" class="theorem conjecture">
 <p><span class="theorem-title"><strong>Problem 10.1</strong></span> <span class="math inline">\(Z\sim N(0,~1)\)</span> olsun. Aşağıdaki olasılıkları önce Z tablosuyla, sonra <code>R</code> ile hesaplayınız ve yoğunluk fonksiyonu üzerinde gösteriniz.</p>
 <ol type="a">
@@ -2714,6 +2833,14 @@ Sonuç olarak <span class="math inline">\(Z\)</span> tablosunu kullanarak <span 
 </div>
 
 
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list" style="display: none">
+<div id="ref-herschel1869" class="csl-entry" role="listitem">
+Herschel, John F. W. 1869. <span>“On the Theory of Probabilities.”</span> <em>Journal of the Institute of Actuaries and Assurance Magazine</em> 15 (3): 179–218. <a href="https://www.jstor.org/stable/41135240">https://www.jstor.org/stable/41135240</a>.
+</div>
+<div id="ref-stigler1986" class="csl-entry" role="listitem">
+Stigler, Stephen M. 1986. <em>The History of Statistics: The Measurement of Uncertainty Before 1900</em>. Cambridge, MA: Harvard University Press.
+</div>
+</div>
 </section>
 
 </main> <!-- /main -->
